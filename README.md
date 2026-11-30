@@ -112,8 +112,7 @@ Comprobación adicional: `python verificar_inmersiva.py` verifica los 330 nodos
 en una ventana de 960×640, indicadores, mochila, menú y pantalla completa.
 
 `python verificar_actualizacion.py` comprueba las reglas nuevas y la correspondencia
-entre las acciones del panel y el motor. `python analisis.py` revisa coherencia;
-`python simulacion.py` ejecuta las 24 000 partidas del análisis de balance.
+entre las acciones del panel y el motor.
 `python verificar_correcciones.py` comprueba los casos de deuda temporal, compras,
 escenas urgentes y guardado/carga (incluidos archivos dañados y fallos de escritura).
 

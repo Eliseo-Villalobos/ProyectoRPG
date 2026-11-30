@@ -25,7 +25,7 @@ correcciones posteriores del motor y la historia.
 La historia pasa de 123 escenas y 103 decisiones a **330 escenas y 307 decisiones**.
 Hay **22 finales narrativos más `game_over`**. Se incorporaron los nuevos episodios,
 las épocas adicionales, los eventos `deuda_1`, `deuda_2`, `deuda_3` y las correcciones
-de coherencia del equipo. También llegaron `analisis.py` y `simulacion.py`.
+de coherencia del equipo.
 
 La interfaz mantiene la presentación inmersiva y el arte pixel art:
 
@@ -87,12 +87,6 @@ indicación del usuario.
 - `verificar_dinamica.py`: expresiones, texto progresivo, decisiones rápidas,
   movimiento y desactivación de animaciones.
 - `verificar_inmersiva.py`: cuadros a 960×640, recursos, mochila y pantalla completa.
-- `simulacion.py`: 3 000 partidas por personaje y estrategia, 24 000 en total.
-  Las estrategias al azar alcanzaron los 23 desenlaces; las sensatas no tuvieron
-  derrotas en esa muestra. Los promedios impresos estuvieron entre 88 y 110 pasos.
-- `analisis.py`: no reportó requisitos imposibles. Conserva avisos de posibles
-  reapariciones o menciones que el contexto identifica como intencionales; no es
-  una demostración de coherencia narrativa completa.
 
 ## Revisión final de coherencia
 
