@@ -6,8 +6,9 @@ import tempfile
 import time
 
 from historia import historia
+from recursos import DATOS
 
-RUTA_FINALES = Path(__file__).resolve().parent / "partidas" / "finales_desbloqueados.json"
+RUTA_FINALES = DATOS / "partidas" / "finales_desbloqueados.json"
 
 
 def reemplazar_archivo(temporal, ruta, intentos=8):

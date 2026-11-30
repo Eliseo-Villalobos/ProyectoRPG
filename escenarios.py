@@ -1,7 +1,7 @@
 """Fondos reutilizables por escena; no altera las reglas de la historia."""
-from pathlib import Path
+from recursos import RECURSOS
 
-FONDOS = Path(__file__).resolve().parent / "assets" / "pixel_art" / "fondos"
+FONDOS = RECURSOS / "assets" / "pixel_art" / "fondos"
 NOMBRES = {
     "mercado": "Frutilandia", "neveria": "La nevería",
     "sotano": "El secreto bajo cero", "prision": "Tras las rejas",

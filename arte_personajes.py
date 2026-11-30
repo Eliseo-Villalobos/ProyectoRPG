@@ -1,10 +1,9 @@
 """Ilustraciones de los protagonistas, independientes de las reglas del juego."""
-from pathlib import Path
-
 from personajes import PERSONAJES
 from PIL import Image
+from recursos import RECURSOS
 
-RETRATOS = Path(__file__).resolve().parent / "assets" / "pixel_art" / "personajes"
+RETRATOS = RECURSOS / "assets" / "pixel_art" / "personajes"
 HOJAS_EXPRESIONES = RETRATOS / "expresiones"
 EXPRESIONES = {
     "normal": "En calma", "feliz": "Alegre", "preocupado": "Preocupado",

@@ -102,6 +102,10 @@ indicación del usuario.
   comisaría, la campana, la doctora Pitahaya, el yate y las frutas congeladas.
 - `docs/RUTAS.md` y `docs/rutas.json` se regeneraron con la historia corregida, y las
   líneas de evidencia de `docs/README_CONSOLA.md` corresponden a esta versión.
+- El guardado reintenta unos instantes si el antivirus u OneDrive bloquean
+  `partida.json` («Acceso denegado» en Windows).
+- `generar_exe.py` crea `dist/Frutinovela.exe` con PyInstaller, y `recursos.py` ubica
+  las imágenes dentro del `.exe` y las partidas junto a él.
 
 ## Pendientes de alcance
 

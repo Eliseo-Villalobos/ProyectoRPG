@@ -24,6 +24,28 @@ El menú gráfico incluye **Introducción** y **Finales desbloqueados**. Al term
 una partida se registra el final en `partidas/finales_desbloqueados.json`, compartido
 con la consola. La lista conserva los finales alcanzados aunque empieces otra partida.
 
+## Ejecutable (Windows)
+
+`Frutinovela.exe` abre el juego con doble clic sin instalar Python ni Pillow: trae
+el intérprete, Tkinter y las 40 imágenes del juego en un solo archivo (unos 120 MB).
+Al abrirse tarda unos segundos en desempacarse. La partida y los finales se guardan
+en una carpeta `partidas/` junto al `.exe`.
+
+Como el `.exe` no tiene firma digital, Windows puede mostrar «Windows protegió su PC»:
+se abre con **Más información → Ejecutar de todas formas**. En equipos con
+*Control inteligente de aplicaciones* activado, Windows lo bloquea; en ese caso se
+juega con `iniciar.bat`.
+
+Para generarlo de nuevo:
+
+```
+python -m pip install -r requirements.txt pyinstaller
+python generar_exe.py
+```
+
+El resultado queda en `dist/Frutinovela.exe` (las carpetas `build/` y `dist/` no se
+suben a Git). `recursos.py` hace que las mismas rutas funcionen con Python y con el `.exe`.
+
 ## Fondos
 
 Los treinta y dos fondos activos están en `assets/pixel_art/fondos/`. Son escenarios reutilizables,

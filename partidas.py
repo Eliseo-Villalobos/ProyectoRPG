@@ -8,8 +8,9 @@ from historia import historia
 from personajes import PERSONAJES
 from escenarios import NOMBRES
 from finales import reemplazar_archivo
+from recursos import DATOS
 
-RUTA_PARTIDA = Path(__file__).resolve().parent / "partidas" / "partida.json"
+RUTA_PARTIDA = DATOS / "partidas" / "partida.json"
 
 
 def validar_partida(datos):
