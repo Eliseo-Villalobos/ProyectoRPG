@@ -10,6 +10,8 @@ integrar lo añadido al repositorio.
 - Repositorio: https://github.com/Eliseo-Villalobos/ProyectoRPG
 - `master`: `f8c7d38`, versión anterior del motor y la historia.
 - Rama con las novedades: `historia`, commit `ebbdad8`.
+- Ampliación de entrega incorporada posteriormente: `d4681f9`, con introducción,
+  menús, registro de finales, nuevas opciones y documentos de rutas.
 - Rama local de trabajo: `codex/integrar-historia`.
 - Clon de revisión: `.codex_tmp/upstream/`, excluido del control de versiones.
 
@@ -63,6 +65,19 @@ acciones fijas se bloquean en escenas de peligro inmediato mediante `SIN_ACCIONE
 
 ## Comprobaciones
 
+La segunda integración conserva todas las correcciones locales, incorpora el menú
+`match-case` de consola y garantiza dos opciones narrativas disponibles. El registro
+de finales usa `finales.py`, escritura atómica y validación de JSON. En consola se
+rechazan caracteres numéricos no convertibles y entradas de tamaño excesivo. La
+interfaz incorpora introducción y consulta de finales. Se corrigió el archivo
+`gitignore` recibido, integrándolo en `.gitignore`.
+
+Las 23 secuencias de `docs/RUTAS.md` y `docs/rutas.json` se regeneraron con este motor;
+`verificar_entrega.py` las reproduce y verifica el registro persistente y las entradas
+inválidas. La documentación de estructuras de consola se conserva en
+`docs/README_CONSOLA.md`. Se retiró la referencia al material audiovisual por
+indicación del usuario.
+
 - `verificar_actualizacion.py`: requisitos, bloqueos, límites, agotamiento,
   recuperación, esperas, tres niveles de cobro, vencimiento, muerte en cobro,
   regreso a la historia, liberación y reinicio temporal; botones gráficos contra
@@ -85,6 +100,6 @@ El requisito académico de «300 decisiones» necesita confirmación: hay 307 no
 con opciones en todo el grafo, pero una partida no recorre todos. Las simulaciones
 no acreditan 300 decisiones por partida.
 
-El registro persistente de finales, epílogos personalizados y ajustes adicionales
-de balance siguen siendo mejoras opcionales del documento de contexto. Los fondos se comparten entre escenas del mismo lugar;
+Los epílogos personalizados y ajustes adicionales de balance siguen siendo mejoras
+opcionales del documento de contexto. Los fondos se comparten entre escenas del mismo lugar;
 no hay una ilustración individual por cada uno de los 330 nodos.

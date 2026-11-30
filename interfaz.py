@@ -6,14 +6,15 @@ import math
 import time
 from pathlib import Path
 from partidas import RUTA_PARTIDA, guardar_partida, cargar_partida
+from finales import cargar_finales, guardar_final
 
 from PIL import Image, ImageOps, ImageTk
 
 from escenarios import FONDOS, NOMBRES, fondo_para, nombre_escenario
-from historia import historia
+from historia import historia, INTRODUCCION
 from juego import (es_final, formatear_texto, opciones_disponibles,
                    procesar_decision, validar_historia, contexto, SIN_COBROS,
-                   TURNOS_PARA_COBRO, es_evento)
+                   TURNOS_PARA_COBRO, es_evento, lista_de_finales, nombre_final)
 from personajes import PERSONAJES
 from iconos import crear_icono, icono_objeto
 from arte_personajes import (EXPRESIONES, clave_jugador,
@@ -39,6 +40,7 @@ class Frutinovela(tk.Tk):
         self.nodo, self.jugador, self.resultado = 1, None, ""
         self.archivo_partida = Path(archivo_partida) if archivo_partida is not None else RUTA_PARTIDA
         self.autoguardado = autoguardado
+        self.archivo_finales = self.archivo_partida.parent / "finales_desbloqueados.json"
         self._error_guardado_avisado = False
         self.protocol("WM_DELETE_WINDOW", self.al_cerrar)
         self.ultimo_fondo = "mercado"
@@ -105,6 +107,9 @@ class Frutinovela(tk.Tk):
         self.boton_guardar.pack(fill="x", padx=8, pady=4)
         self.boton_cargar = self.boton(self.menu, "Continuar partida", self.cargar_actual)
         self.boton_cargar.pack(fill="x", padx=8, pady=4)
+        self.boton(self.menu, "Introducción", self.mostrar_introduccion).pack(fill="x", padx=8, pady=4)
+        self.boton_finales = self.boton(self.menu, "Finales desbloqueados", self.mostrar_finales)
+        self.boton_finales.pack(fill="x", padx=8, pady=4)
         self.estado_guardado = tk.Label(self.menu, text="Guardado automático", bg=PANEL,
                                         fg=MUTED, font=("Consolas", 9), pady=4)
         self.estado_guardado.pack(fill="x")
@@ -264,6 +269,8 @@ class Frutinovela(tk.Tk):
         self.distribuir()
 
     def actualizar_hud(self):
+        obtenidos = cargar_finales(self.archivo_finales)
+        self.boton_finales.configure(text=f"Finales {len(obtenidos)}/{len(lista_de_finales(historia))}")
         self.boton_guardar.configure(state="normal" if self.jugador else "disabled")
         self.boton_cargar.configure(state="normal" if self.archivo_partida.is_file() else "disabled")
         self.estado.configure(text=(f"{self.jugador['nombre']} · {self.jugador['decisiones']} decisiones"
@@ -387,6 +394,46 @@ class Frutinovela(tk.Tk):
         self.mostrar()
         if self.autoguardado:
             self.guardar_actual(silencioso=True)
+            self.registrar_final_actual()
+
+    def mostrar_info(self, titulo, texto):
+        ventana = tk.Toplevel(self)
+        ventana.transient(self)
+        ventana.title(titulo)
+        ventana.geometry("720x500")
+        ventana.configure(bg=PANEL)
+        tk.Label(ventana, text=titulo, bg=PANEL, fg=ACCENT,
+                 font=("Consolas", 14, "bold"), pady=12).pack(fill="x")
+        cuerpo = tk.Text(ventana, bg=PAPEL, fg=TINTA, wrap="word", font=("Consolas", 12),
+                         padx=15, pady=12, relief="flat")
+        barra = tk.Scrollbar(ventana, command=cuerpo.yview)
+        barra.pack(side="right", fill="y")
+        cuerpo.configure(yscrollcommand=barra.set)
+        cuerpo.pack(fill="both", expand=True)
+        cuerpo.insert("1.0", texto)
+        cuerpo.configure(state="disabled")
+        self.boton(ventana, "Cerrar", ventana.destroy).pack(fill="x", padx=10, pady=8)
+
+    def mostrar_introduccion(self):
+        self.mostrar_info("Frutinovela · Introducción", "\n\n".join(
+            f"{i+1}/{len(INTRODUCCION)}\n{pagina}" for i, pagina in enumerate(INTRODUCCION)))
+
+    def mostrar_finales(self):
+        obtenidos = cargar_finales(self.archivo_finales)
+        lineas = [f"{len(obtenidos)} de {len(lista_de_finales(historia))} finales desbloqueados.\n"]
+        for final in lista_de_finales(historia):
+            lineas.append("[✓] " + nombre_final(historia, final) if final in obtenidos else "[ ] ???")
+        self.mostrar_info("Finales desbloqueados", "\n".join(lineas))
+
+    def registrar_final_actual(self):
+        if not es_final(historia, self.nodo):
+            return
+        try:
+            finales = guardar_final(self.nodo, self.archivo_finales)
+            self.boton_finales.configure(text=f"Finales {len(finales)}/{len(lista_de_finales(historia))}")
+            self.capitulo.configure(text=f"{nombre_final(historia, self.nodo)} · {len(finales)}/{len(lista_de_finales(historia))} finales")
+        except OSError:
+            messagebox.showwarning("Finales", "La partida terminó, pero no se pudo guardar el final desbloqueado.")
 
     def guardar_actual(self, silencioso=False):
         if self.jugador is None:
@@ -419,6 +466,8 @@ class Frutinovela(tk.Tk):
         self.menu_abierto = self.mochila_abierta = self.acciones_abiertas = False
         self.mostrar()
         self.estado_guardado.configure(text="Partida recuperada", fg=ACCENT)
+        if self.autoguardado:
+            self.registrar_final_actual()
         return True
 
     def al_cerrar(self):

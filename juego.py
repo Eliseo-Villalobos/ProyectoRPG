@@ -1,6 +1,8 @@
 #PROYECTO FINAL JUEGO RPG - FRUTINOVELA
 #ARCHIVO PRINCIPAL: motor del juego y ciclo principal (este es el que se ejecuta)
-from historia import historia
+from finales import (RUTA_FINALES, cargar_finales as _cargar_finales,
+                     guardar_final as _guardar_final)
+from historia import historia, INTRODUCCION
 from personajes import crear_jugador, aplicar_efectos, cumple_requisito
 
 #REGLAS DEL JUEGO (ajustables)
@@ -130,11 +132,11 @@ def acciones_disponibles(historia, nodo, jugador):
 def opciones_disponibles(historia, nodo, jugador):
     opciones = [op for op in historia[nodo]["opciones"] if cumple_requisito(jugador, op)]
     #Cansancio: se ocultan las opciones que cuestan mas energia de la que tienes,
-    #salvo que no quede ninguna (entonces el jugador tiene que forzarse).
+    #salvo que queden menos de 2 (entonces el jugador tiene que forzarse).
     if jugador is not None:
         posibles = [op for op in opciones
                     if -op.get("efectos", {}).get("energia", 0) <= jugador["energia"]]
-        if posibles:
+        if len(posibles) >= min(2, len(opciones)):   #siempre quedan al menos 2 opciones
             opciones = posibles
     return opciones + acciones_disponibles(historia, nodo, jugador)
 
@@ -206,14 +208,67 @@ def validar_historia(historia):
             if op.get("destino") != "REGRESO" and op.get("destino") not in historia:
                 errores.append(f"Nodo {clave}: el destino {op.get('destino')!r} no existe")
         condicionales = ("requiere", "requiere_dinero", "bloquea")
-        if nodo["opciones"] and all(any(c in op for c in condicionales) for op in nodo["opciones"]):
-            errores.append(f"Nodo {clave}: todas las opciones tienen requisito (el jugador podria atorarse)")
+        libres = [op for op in nodo["opciones"] if not any(c in op for c in condicionales)]
+        if nodo["opciones"] and len(libres) < 2:
+            errores.append(f"Nodo {clave}: tiene menos de 2 opciones sin condiciones")
     return errores
 
 def contar_decisiones(historia):
     return sum(1 for nodo in historia.values() if nodo["opciones"])
 
+#FINALES DESBLOQUEADOS (se guardan en un archivo junto al juego)
+ARCHIVO_FINALES = RUTA_FINALES
+
+def lista_de_finales(historia):
+    return [k for k, n in historia.items() if not n["opciones"]]
+
+def cargar_finales():
+    return _cargar_finales(ARCHIVO_FINALES)
+
+def guardar_final(final):
+    return _guardar_final(final, ARCHIVO_FINALES)
+
+def nombre_final(historia, final):
+    texto = historia[final]["texto"]
+    if texto.startswith("FINAL:"):
+        return texto.split(".")[0].replace("FINAL: ", "")    #"FINAL: JUSTICIA. ..." -> "JUSTICIA"
+    return "GAME OVER"
+
 #FUNCIONES DE INTERFAZ (DE MOMENTO EN CONSOLA)
+def pausa():
+    input("\n(Presiona Enter para continuar...)")
+
+def mostrar_introduccion():
+    for pagina in INTRODUCCION:
+        print("\n" + "=" * 60)
+        print(pagina)
+        pausa()
+
+def mostrar_instrucciones():
+    print("\n" + "=" * 60)
+    print("COMO JUGAR\n")
+    print("- En cada escena escribe el NUMERO de la opcion que quieres y presiona Enter.")
+    print("- Tus decisiones cambian la historia: hay 5 lineas distintas y mas de 20 finales.")
+    print("- Arriba ves tu Vida, Dinero y Energia.")
+    print("  * Si tu dinero queda negativo, le debes a Don Mango y vendran a cobrarte.")
+    print("  * Si tu energia llega a 0, quedas agotado y pierdes vida en cada decision.")
+    print("- Las opciones [Descanso], [Trabajo] y [Salud] sirven para recuperarte.")
+    print("  No avanzan la historia.")
+    print("- Algunas opciones solo aparecen si tienes un objeto, dinero suficiente")
+    print("  o si hiciste algo antes.")
+    pausa()
+
+def mostrar_rutas(historia):
+    finales = lista_de_finales(historia)
+    obtenidos = cargar_finales()
+    print("\n" + "=" * 60)
+    print(f"FINALES DESBLOQUEADOS: {len(obtenidos & set(finales))} de {len(finales)}\n")
+    for final in finales:
+        marca = "[X]" if final in obtenidos else "[ ]"
+        nombre = nombre_final(historia, final) if final in obtenidos else "???"
+        print(f"  {marca} {nombre}")
+    pausa()
+
 def mostrar_escena(texto, opciones, jugador):
     print("\n" + "=" * 60)
     if jugador is not None:
@@ -227,18 +282,22 @@ def mostrar_escena(texto, opciones, jugador):
         print(f"  {i}. {formatear_texto(op['texto'], jugador)}")
 
 def pedir_opcion(cantidad):
+    """Pide un numero entre 1 y cantidad. Regresa el indice (desde 0). Nunca truena."""
     while True:
-        entrada = input("Elige una opcion: ")
-        if entrada.isdigit() and 1 <= int(entrada) <= cantidad:
-            return int(entrada) - 1
-        print("Opcion no valida, intenta de nuevo.")
+        entrada = input(f"Elige una opcion (1-{cantidad}): ").strip()
+        if entrada.isascii() and entrada.isdecimal() and len(entrada) <= len(str(cantidad)):
+            numero = int(entrada)
+            if 1 <= numero <= cantidad:
+                return numero - 1
+        print(f"Opcion no valida. Escribe un numero del 1 al {cantidad}.")
 
 def mostrar_resultado(resultado, jugador):
     if resultado:
         print(">> " + formatear_texto(resultado, jugador))
 
-#CICLO PRINCIPAL
+#CICLO PRINCIPAL DE UNA PARTIDA
 def jugar(historia):
+    mostrar_introduccion()
     jugador = None        #todavia no existe: se crea en la primera decision
     nodo = 1
     while not es_final(historia, nodo):
@@ -248,6 +307,50 @@ def jugar(historia):
         nodo, resultado, jugador = procesar_decision(historia, nodo, indice, jugador)
         mostrar_resultado(resultado, jugador)
     mostrar_escena(historia[nodo]["texto"], [], jugador)
+    try:
+        finales = guardar_final(nodo)
+    except OSError:
+        print("No se pudo guardar el registro de finales. La partida sí terminó.")
+        finales = cargar_finales()
+    total = len(lista_de_finales(historia))
+    print(f"\nTomaste {jugador['decisiones']} decisiones. "
+          f"Llevas {len(finales & set(lista_de_finales(historia)))} de {total} finales desbloqueados.")
+    return nodo
+
+#MENU PRINCIPAL (seleccion multiple con match-case)
+def menu_principal(historia):
+    while True:
+        print("\n" + "=" * 60)
+        print("            F R U T I N O V E L A")
+        print("=" * 60)
+        print("  1. Jugar")
+        print("  2. Como jugar")
+        print("  3. Finales desbloqueados")
+        print("  4. Salir")
+        match pedir_opcion(4) + 1:
+            case 1:
+                otra_vez = True
+                while otra_vez:                      #permite volver a jugar
+                    jugar(historia)
+                    print("\nQuieres volver a jugar?")
+                    print("  1. Si, otra partida")
+                    print("  2. Volver al menu principal")
+                    print("  3. Salir del juego")
+                    match pedir_opcion(3) + 1:
+                        case 1:
+                            otra_vez = True
+                        case 2:
+                            otra_vez = False
+                        case 3:
+                            print("\nGracias por jugar Frutinovela.")
+                            return
+            case 2:
+                mostrar_instrucciones()
+            case 3:
+                mostrar_rutas(historia)
+            case 4:
+                break
+    print("\nGracias por jugar Frutinovela.")
 
 if __name__ == "__main__":
     errores = validar_historia(historia)
@@ -257,4 +360,7 @@ if __name__ == "__main__":
             print(" -", e)
     else:
         print(f"Historia cargada: {contar_decisiones(historia)} decisiones.")
-        jugar(historia)
+        try:
+            menu_principal(historia)
+        except (KeyboardInterrupt, EOFError):     #si el usuario cierra con Ctrl+C
+            print("\n\nJuego cerrado. Hasta pronto.")

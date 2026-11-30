@@ -11,6 +11,7 @@ para ver la procedencia, los cambios integrados y las verificaciones.
 Instala la dependencia con `python -m pip install -r requirements.txt`.
 Ejecuta `python interfaz.py` o abre `iniciar.bat` en Windows.
 Tkinter viene incluido con el instalador habitual de Python para Windows.
+Se necesita Python 3.10 o superior para el menú de consola con `match-case`.
 
 Elige con los botones o con las teclas numéricas. Puedes reiniciar desde
 «Nueva partida». El progreso se guarda automáticamente tras cada decisión y al
@@ -18,6 +19,10 @@ cerrar la ventana. Desde el menú puedes **Guardar partida** o **Continuar parti
 Se utiliza una ranura en `partidas/partida.json`; comenzar otra partida y elegir
 personaje sustituye esa ranura. Los archivos personales de `partidas/` no se suben a Git.
 La versión de consola sigue disponible con `python juego.py`.
+
+El menú gráfico incluye **Introducción** y **Finales desbloqueados**. Al terminar
+una partida se registra el final en `partidas/finales_desbloqueados.json`, compartido
+con la consola. La lista conserva los finales alcanzados aunque empieces otra partida.
 
 ## Fondos
 
@@ -111,3 +116,15 @@ entre las acciones del panel y el motor. `python analisis.py` revisa coherencia;
 `python simulacion.py` ejecuta las 24 000 partidas del análisis de balance.
 `python verificar_correcciones.py` comprueba los casos de deuda temporal, compras,
 escenas urgentes y guardado/carga (incluidos archivos dañados y fallos de escritura).
+
+## Rutas y evidencias de entrega
+
+`docs/rutas.png` y `docs/rutas.pdf` contienen el esquema general recibido del equipo.
+`docs/RUTAS.md` contiene las 23 rutas regeneradas para este motor integrado y aclara
+qué pasos requieren abrir el panel C. `docs/rutas.json` permite reproducirlas de
+forma automática. `python generar_rutas.py` actualiza las secuencias y
+`python verificar_entrega.py` comprueba que cada una llegue al final indicado.
+
+La referencia de estructuras de programación y criterios de evaluación está en
+`docs/README_CONSOLA.md`. El archivo de exclusiones de Git es `.gitignore` y protege
+partidas, finales personales y archivos temporales.
