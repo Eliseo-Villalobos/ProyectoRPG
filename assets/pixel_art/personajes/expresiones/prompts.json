@@ -1,0 +1,16 @@
+{
+  "herramienta": "image_gen integrada",
+  "referencias": [
+    "../cocardo.png",
+    "../manzanuela.png",
+    "../melonie.png",
+    "../naranjo.png"
+  ],
+  "disposicion": {
+    "arriba_izquierda": "feliz",
+    "arriba_derecha": "preocupado",
+    "abajo_izquierda": "asustado",
+    "abajo_derecha": "decidido"
+  },
+  "prompt": "Use case: identity-preserve. Image 1 is the character identity and pixel-art style reference. Create ONE production sprite-sheet asset of this SAME character with FOUR distinct facial expressions. Strict 2 by 2 equal-cell grid, square canvas. Each quadrant contains ONE entire full-body character centered in its own cell, identical scale and standing pose, identical baseline relative to cell, consistent body silhouette and clothing/accessories/colors/pixel size. Keep 10 percent transparent padding inside each cell, absolutely no overlap between cells. TOP LEFT: HAPPY, open warm delighted smile, relaxed eyebrows. TOP RIGHT: WORRIED, visibly anxious raised pinched brows, small concerned mouth. BOTTOM LEFT: AFRAID, wide eyes and small open startled mouth, frightened. BOTTOM RIGHT: DETERMINED, sharply lowered focused brows, confident closed mouth. Facial changes should be strongly readable at small size. Preserve the reference's distinctive fruit body, every outfit accessory, shoes, keys/notebook/phone/bag as applicable. Authentic crisp chunky 16-bit pixel art with square pixel clusters and limited palette, no blur or painting. Truly transparent background throughout, no ground, no shadows, no text, no labels, no panel dividers, no watermark. This is a game sprite sheet sliced precisely into four equal quadrants; keep ALL pixels of each figure INSIDE its cell."
+}

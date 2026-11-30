@@ -93,6 +93,16 @@ ACCIONES = {
 #Lugares donde Don Mango NO puede cobrar (la cuenta de deuda se pausa)
 SIN_COBROS = {"zombie", "tiempo"}
 
+# Escenas en las que no hay tiempo para comer, dormir, trabajar o ir al médico.
+SIN_ACCIONES = {
+    "c1_06", "c1_07", "c1_07b", "c2_02", "c2_03", "c2_05", "c2_09b", "c2_12",
+    "c3_04", "c3_05", "c3_11", "c4_04", "c4_05", "c4_p1", "c4_p2", "c4_p3", "c4_p4",
+    "c4_j1", "c4_j2", "c4_j3", "c4_j4", "c4_j5", "c4_j6", "c4_07b",
+    "c5_06", "c5_r2", "c5_08", "c5_09", "c5_10", "c5_11",
+    "z_r3", "z_06", "z_07", "z_08", "z_c3", "z_c4", "z_c5", "z_09",
+    "v_05", "v_ft4", "v_09", "v_80_4",
+}
+
 #FUNCIONES PARA EL DESARROLLO DE LA HISTORIA
 #FUNCION PARA MOSTRAR EL NOMBRE DEL PERSONAJE Y LA DEUDA EN LOS TEXTOS
 def formatear_texto(texto, jugador):
@@ -106,7 +116,7 @@ def es_evento(nodo):
 
 #FUNCION PARA SABER QUE ACCIONES FIJAS PUEDE USAR EL JUGADOR EN ESTE LUGAR
 def acciones_disponibles(historia, nodo, jugador):
-    if jugador is None or es_evento(nodo) or es_final(historia, nodo):
+    if jugador is None or nodo in SIN_ACCIONES or es_evento(nodo) or es_final(historia, nodo):
         return []
     disponibles = []
     for acc in ACCIONES[contexto(nodo)]:
@@ -139,13 +149,15 @@ def revisar_estado(jugador, siguiente, historia):
     if jugador["agotado"]:
         jugador["vida"] -= DANO_AGOTAMIENTO
         avisos.append(f"Estás agotado: pierdes {DANO_AGOTAMIENTO} de vida. Come algo o duerme.")
-    #Deuda (se pausa donde Don Mango no puede cobrar o si trabaja para ti)
-    if contexto(siguiente) in SIN_COBROS or "mango_esclavo" in jugador["flags"]:
-        return siguiente, avisos
+    # Pagar liquida la deuda incluso cuando los cobros están pausados.
     if jugador["dinero"] >= 0:
         jugador["turnos_en_deuda"] = 0
         jugador["nivel_deuda"] = 0
-    else:
+        return siguiente, avisos
+    #Deuda (se pausa donde Don Mango no puede cobrar o si trabaja para ti)
+    if contexto(siguiente) in SIN_COBROS or "mango_esclavo" in jugador["flags"]:
+        return siguiente, avisos
+    if jugador["dinero"] < 0:
         jugador["turnos_en_deuda"] += 1
         avisos.append(f"Debes {abs(jugador['dinero'])} monedas a Don Mango.")
         llega_cobro = jugador["turnos_en_deuda"] >= TURNOS_PARA_COBRO

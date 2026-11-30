@@ -1,0 +1,5 @@
+{
+  "herramienta": "image_gen integrada",
+  "objetivo": "fondos/plaza_2076.png",
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Change ONLY the bronze statue on the central pedestal. The statue must depict FRESA, an anthropomorphic STRAWBERRY whose actual torso/head IS a single recognizable strawberry: broad heart-shaped top tapering to a pointed bottom, carved strawberry seeds across the body, small leafy crown on top, short little arms and legs, proud friendly face. The whole statue and crown are bronze sculpture, not living fruit. Do NOT depict a round orange/apple/coconut person holding a separate strawberry. Remove the separate fruit held in the current statue's hand and the superhero cape. One arm can rest at the hip and the other gesture outward. Keep the pedestal, all architecture, solar panels, fountain, gardens, lighting, camera, composition, pixel-art density and colors completely unchanged. Crisp 16-bit pixel art, no blur, no text, no watermark."
+}

@@ -1,0 +1,6 @@
+{
+  "herramienta": "image_gen integrada",
+  "objetivo": "fondos/museo_2076.png",
+  "referencia_identidad": "fondos/sotano.png",
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target museum background; image 2 is ONLY the identity reference for the Crono-3000 freezer. Change ONLY the central museum exhibit machine in image 1 to match the machine from image 2: a broad rectangular teal industrial freezer with TWO rectangular hinged doors, one round red handwheel across the middle, a big cream circular temperature gauge on top, external pipes and a side motor. Scale it to fit on the existing low museum platform. It is safely decommissioned, lightly frosted, not leaking. Remove the current narrow round-window machine completely. Keep the rest of image 1's museum architecture, display cases, plants, solar panels, lighting, camera, color palette, pixel-art scale and composition unchanged. Do not import the basement or pink frost piles from image 2. Crisp 16-bit pixel art, stepped outlines, no blur, no text, no UI, no watermark."
+}
