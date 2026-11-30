@@ -503,7 +503,9 @@ class Frutinovela(tk.Tk):
             texto = f"{i + 1}  {formatear_texto(op['texto'], self.jugador)}"
             if "personaje" in op:
                 p = PERSONAJES[op["personaje"]]
-                texto += f"  ·  Vida {p['vida']} / Monedas {p['dinero']} / Energía {p['energia']}"
+                # El texto largo se conserva en consola; aquí las ilustraciones y
+                # los recursos iniciales evitan repetir datos en botones enormes.
+                texto = f"{i+1}  {p['nombre']} · Vida {p['vida']} / Monedas {p['dinero']} / Energía {p['energia']}"
             if "accion" in op:
                 boton = self.boton(self.acciones, texto, lambda idx=i: self.elegir(idx))
                 boton.pack(fill="x", pady=3)
