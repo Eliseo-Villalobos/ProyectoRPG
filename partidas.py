@@ -7,6 +7,7 @@ import tempfile
 from historia import historia
 from personajes import PERSONAJES
 from escenarios import NOMBRES
+from finales import reemplazar_archivo
 
 RUTA_PARTIDA = Path(__file__).resolve().parent / "partidas" / "partida.json"
 
@@ -63,7 +64,7 @@ def guardar_partida(nodo, jugador, resultado="", ultimo_fondo="mercado", animaci
             json.dump(datos, f, ensure_ascii=False, indent=2)
             f.flush()
             os.fsync(f.fileno())
-        os.replace(temporal, ruta)
+        reemplazar_archivo(temporal, ruta)
     finally:
         if temporal and temporal.exists():
             temporal.unlink()

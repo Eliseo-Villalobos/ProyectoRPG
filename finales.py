@@ -3,10 +3,24 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import time
 
 from historia import historia
 
 RUTA_FINALES = Path(__file__).resolve().parent / "partidas" / "finales_desbloqueados.json"
+
+
+def reemplazar_archivo(temporal, ruta, intentos=8):
+    """En Windows, el antivirus u OneDrive pueden abrir el archivo un instante y
+    os.replace falla con 'Acceso denegado'; se reintenta unas veces antes de rendirse."""
+    for intento in range(intentos):
+        try:
+            os.replace(temporal, ruta)
+            return
+        except PermissionError:
+            if intento == intentos - 1:
+                raise
+            time.sleep(0.05 * (intento + 1))
 
 
 def cargar_finales(ruta=RUTA_FINALES):
@@ -38,7 +52,7 @@ def guardar_final(final, ruta=RUTA_FINALES):
             json.dump(sorted(finales), f, ensure_ascii=False, indent=2)
             f.flush()
             os.fsync(f.fileno())
-        os.replace(temporal, ruta)
+        reemplazar_archivo(temporal, ruta)
     finally:
         if temporal and temporal.exists():
             temporal.unlink()
