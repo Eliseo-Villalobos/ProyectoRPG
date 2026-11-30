@@ -1,4 +1,4 @@
-> Referencia de consola procedente de la actualización del equipo. Las líneas citadas son orientativas; consulta el README principal para la interfaz y las correcciones integradas.
+> Referencia de consola procedente de la actualización del equipo. Las líneas citadas corresponden a la versión actual; consulta el README principal para la interfaz y las correcciones integradas.
 
 # Frutinovela RPG
 
@@ -43,17 +43,17 @@ python juego.py
 |---|---|---|
 | 1.2 | Código fuente completo | `juego.py`, `personajes.py`, `historia.py` (código indentado y comentado) |
 | 1.3 | Esquema de rutas | `docs/rutas.png` (diagrama) y `docs/RUTAS.md` (ruta escrita para cada final) |
-| 2.1 | Introducción | Opción 1 del menú: 3 páginas de introducción (`historia.py`, `INTRODUCCION`, línea 7; `mostrar_introduccion` en `juego.py`, línea 237), luego la elección de personaje con su descripción |
+| 2.1 | Introducción | Opción 1 del menú: 3 páginas de introducción (`historia.py`, `INTRODUCCION`, línea 7; `mostrar_introduccion` en `juego.py`, línea 241), luego la elección de personaje con su descripción. En la interfaz gráfica la introducción se abre sola al iniciar (`interfaz.py`, bloque principal) |
 | 2.2 | Coherencia y cierre | Cualquier secuencia de `docs/RUTAS.md` llega a su final; cada final cierra la historia de su línea |
-| 2.3 | Claridad de opciones | Opciones numeradas y la pregunta indica el rango: «Elige una opcion (1-4):» (`pedir_opcion`, línea 280) |
+| 2.3 | Claridad de opciones | Opciones numeradas y la pregunta indica el rango: «Elige una opcion (1-4):» (`pedir_opcion`, línea 287) |
 | 2.4 | Demostración y explicación | Explicación: sección «Estructuras de programación usadas» de este README. Rutas demostradas: `docs/RUTAS.md` |
-| 3.1 | 300 decisiones | Al ejecutar, el juego imprime «Historia cargada: 307 decisiones» (`contar_decisiones`, línea 204). Desglose por capítulo en `docs/rutas.png` |
-| 3.2 | Al menos 2 opciones | `validar_historia` (línea 191) exige que cada nodo tenga al menos 2 opciones sin condiciones, y lo revisa al arrancar |
-| 3.3 | Consecuencias reales | Ruta A vs. B en `historia.py`: nodo `c3_05` (línea 486), ignorar el apagón lleva a la línea zombie y atenderlo sigue el capítulo 3. Nodo `c4_04` (línea 648), con la flag `sin_cajas` evitas la cárcel y entras a la línea del triunfo |
+| 3.1 | 300 decisiones | Al ejecutar, el juego imprime «Historia cargada: 307 decisiones» (`contar_decisiones`, línea 216; se imprime en la línea 362). Desglose por capítulo en `docs/rutas.png` |
+| 3.2 | Al menos 2 opciones | `validar_historia` (`juego.py`, línea 203) exige que cada nodo tenga al menos 2 opciones sin condiciones, y lo revisa al arrancar |
+| 3.3 | Consecuencias reales | Ruta A vs. B en `historia.py`: nodo `c3_05` (línea 493), ignorar el apagón lleva a la línea zombie y atenderlo sigue el capítulo 3. Nodo `c4_04` (línea 655), con la flag `sin_cajas` evitas la cárcel y entras a la línea del triunfo |
 | 3.4 | Varios finales | 22 finales + `game_over`. Ver `docs/RUTAS.md` |
-| 4.1 | Variables de estado | `crear_jugador` (`personajes.py`, línea 40); se consultan en `cumple_requisito` (línea 83) |
-| 4.2 | if / elif / else | `procesar_decision` (`juego.py`, líneas 166–181); `revisar_estado` (líneas 137–160) |
-| 4.3 | Selección múltiple | `match-case` en `menu_principal` (`juego.py`, líneas 320 y 329); `elif` encadenado en `aplicar_efectos` (`personajes.py`, líneas 61–72) |
+| 4.1 | Variables de estado | `crear_jugador` (`personajes.py`, línea 40); se consultan en `cumple_requisito` (`personajes.py`, línea 84) |
+| 4.2 | if / elif / else | `procesar_decision` (`juego.py`, líneas 176–197); `revisar_estado` (líneas 144–174) |
+| 4.3 | Selección múltiple | `match-case` en `menu_principal` (`juego.py`, líneas 330 y 339); `elif` encadenado en `aplicar_efectos` (`personajes.py`, líneas 62–74) |
 | 4.4 | Funciones | 24 funciones en `juego.py` y 4 en `personajes.py`; el bloque principal solo valida y llama a `menu_principal` |
-| 4.5 | Ciclos | `while` en `jugar` (297), `pedir_opcion` (282), `menu_principal` (312) y «volver a jugar» (323); `for` en `aplicar_efectos` (`personajes.py`, 60) |
-| 4.6 | Validación de datos | `pedir_opcion` (líneas 280–287): probar «hola», «0», «99», «-1» o Enter vacío; el juego vuelve a preguntar. Ctrl+C cierra sin error (línea 355) |
+| 4.5 | Ciclos | `while` en `jugar` (`juego.py`, 303), `pedir_opcion` (286), `menu_principal` (322) y «volver a jugar» (333); `for` en `aplicar_efectos` (`personajes.py`, 61) |
+| 4.6 | Validación de datos | `pedir_opcion` (`juego.py`, líneas 284–292): probar «hola», «0», «99», «-1» o Enter vacío; el juego vuelve a preguntar. Ctrl+C cierra sin error (línea 365) |

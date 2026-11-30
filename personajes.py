@@ -57,7 +57,8 @@ def crear_jugador(clave_personaje):
 
 #FUNCION PARA APLICAR LAS CONSECUENCIAS DE UNA DECISION AL JUGADOR
 def aplicar_efectos(jugador, efectos):
-    for clave, valor in efectos.items():
+    #Si hay reinicio de tiempo se aplica primero, para no borrar los efectos nuevos
+    for clave, valor in sorted(efectos.items(), key=lambda e: e[0] != "reiniciar_tiempo"):
         if clave == "item":
             jugador["inventario"].append(valor)
         elif clave == "flag":

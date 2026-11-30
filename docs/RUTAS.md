@@ -15,12 +15,12 @@ El esquema general se conserva en `rutas.png` y `rutas.pdf`. `rutas.json` permit
 | JUSTICIA | Naranjo | 157 | 156 |
 | REDENCIÓN | Manzanuela | 140 | 139 |
 | SABOR CEREZA | Manzanuela | 160 | 159 |
-| DOBLE SABOR | Melonie | 153 | 152 |
+| DOBLE SABOR | Naranjo | 156 | 155 |
 | SOCIOS OTRA VEZ | Manzanuela | 156 | 155 |
 | EL RETIRO | Melonie | 57 | 56 |
 | EL IMPERIO HELADO | Naranjo | 156 | 155 |
-| TRIUNFO LIMPIO | Melonie | 155 | 154 |
-| SÁLVESE QUIEN PUEDA | Melonie | 103 | 102 |
+| TRIUNFO LIMPIO | Naranjo | 151 | 150 |
+| SÁLVESE QUIEN PUEDA | Melonie | 108 | 107 |
 | FRUTILANDIA BAJO CERO | Cocardo | 140 | 139 |
 | EL HÉROE | Cocardo | 127 | 126 |
 | NIEVE FRUTOMBI | Melonie | 130 | 129 |
@@ -88,7 +88,7 @@ El esquema general se conserva en `rutas.png` y `rutas.pdf`. `rutas.json` permit
 
 **Pasos que requieren C en la interfaz:** 7, 8, 9, 14, 15, 17, 30, 31, 34, 35, 40, 43, 66, 67, 70, 71, 72, 76, 77, 80, 85, 88, 89, 95, 96, 110, 113, 123.
 
-> FINAL: REDENCIÓN. Las frutas no olvidan, pero ven que Manzanuela dice la verdad. Cumple su castigo y, al salir, Fresa lo espera con una receta de nieve honesta.
+> FINAL: REDENCIÓN. Las frutas no olvidan, pero ven que Manzanuela dice la verdad. Cumple su castigo y, al salir, Fresa le espera afuera con una receta de nieve honesta.
 
 ## SABOR CEREZA
 
@@ -106,17 +106,17 @@ El esquema general se conserva en `rutas.png` y `rutas.pdf`. `rutas.json` permit
 
 ## DOBLE SABOR
 
-**Personaje:** Melonie · **Decisiones:** 152 · **Nodo final:** `f_congelado`
+**Personaje:** Naranjo · **Decisiones:** 155 · **Nodo final:** `f_congelado`
 
 **Secuencia de números:**
 
 ```
-3 1 2 3 1 2 1 1 2 1 1 2 4 1 1 3 2 3 1 1 2 2 2 1 2 4 3 1 4 2 1 2 1 2 4 1 3 4 4 4 2 1 3 3 3 4 4 4 2 1 1 1 3 2 2 2 1 3 3 1 2 1 2 2 5 2 4 2 1 1 4 1 3 1 1 3 3 4 4 2 3 2 1 4 3 3 1 2 1 2 3 3 1 3 2 3 3 2 3 4 3 4 2 4 4 4 4 1 1 3 4 1 2 2 2 2 1 2 3 1 2 2 1 1 1 4 2 1 3 2 1 1 1 3 4 3 2 1 2 2 3 1 2 1 2 3 1 3 3 3 1 3 3
+4 3 2 3 1 1 2 2 3 1 2 2 4 2 3 4 1 1 2 1 1 1 1 2 2 1 3 3 1 1 1 2 3 1 3 2 2 1 1 3 2 3 3 1 2 1 2 3 2 2 1 2 2 3 3 3 3 3 1 1 2 2 4 2 1 3 3 5 2 3 2 1 3 3 4 1 3 2 1 4 4 3 1 3 3 3 1 2 3 4 1 1 4 3 2 2 1 1 3 4 2 2 1 1 4 1 1 2 2 3 3 1 4 1 4 4 2 1 1 3 1 5 1 1 2 1 1 1 4 1 4 3 2 2 3 3 2 2 4 2 3 3 2 2 3 3 2 3 3 1 1 3 1 1 2 3
 ```
 
-**Pasos que requieren C en la interfaz:** 13, 26, 27, 29, 35, 38, 39, 40, 46, 47, 48, 65, 67, 71, 78, 79, 84, 100, 102, 104, 105, 106, 107, 111, 126, 135.
+**Pasos que requieren C en la interfaz:** 2, 13, 16, 28, 57, 58, 63, 68, 75, 77, 80, 81, 84, 85, 86, 90, 93, 100, 105, 113, 115, 116, 122, 129, 131, 139.
 
-> FINAL: DOBLE SABOR. Cereza y Melonie quedan congelados juntos. Años después, alguien encuentra el congelador y prueba la escarcha...
+> FINAL: DOBLE SABOR. Cereza y Naranjo quedan congelados juntos. Años después, alguien encuentra el congelador y prueba la escarcha...
 
 ## SOCIOS OTRA VEZ
 
@@ -162,29 +162,29 @@ El esquema general se conserva en `rutas.png` y `rutas.pdf`. `rutas.json` permit
 
 ## TRIUNFO LIMPIO
 
-**Personaje:** Melonie · **Decisiones:** 154 · **Nodo final:** `f_triunfo_limpio`
+**Personaje:** Naranjo · **Decisiones:** 150 · **Nodo final:** `f_triunfo_limpio`
 
 **Secuencia de números:**
 
 ```
-3 1 2 1 3 1 2 3 1 2 2 3 3 4 1 3 3 1 3 1 1 2 4 1 3 2 1 2 2 3 2 1 5 2 2 1 2 3 1 1 1 1 4 4 4 1 1 3 1 2 2 2 2 3 1 1 1 1 2 2 1 2 1 1 2 1 3 5 3 3 2 2 2 3 1 2 2 3 3 4 3 1 3 3 2 1 1 3 2 1 2 3 2 2 1 4 3 3 3 1 2 4 1 4 6 1 2 2 3 4 4 2 3 2 1 3 2 3 2 2 3 4 1 3 1 1 2 1 2 6 4 3 1 3 2 4 2 2 1 3 1 1 3 2 1 1 1 2 1 2 3 1 1 2 1
+4 1 1 4 2 1 3 2 1 1 2 1 2 1 1 3 3 3 4 4 2 2 1 2 1 4 5 4 2 1 1 1 4 5 2 4 3 2 1 3 3 2 2 2 2 3 2 1 1 1 1 3 1 1 1 1 4 2 2 3 3 4 3 3 1 1 2 4 1 4 1 3 2 3 3 1 2 5 1 4 4 3 2 4 3 1 2 4 1 2 2 1 1 1 2 2 1 1 2 1 2 4 1 3 3 3 1 1 3 2 3 5 1 2 1 3 2 2 1 2 3 1 1 4 2 2 2 1 1 3 2 2 2 1 3 2 1 4 2 1 3 1 3 2 3 2 2 2 1 1 1
 ```
 
-**Pasos que requieren C en la interfaz:** 12, 13, 14, 19, 23, 30, 33, 43, 44, 45, 68, 80, 96, 102, 104, 105, 110, 111, 113, 130, 136, 151.
+**Pasos que requieren C en la interfaz:** 4, 19, 20, 26, 27, 28, 33, 34, 36, 57, 62, 68, 70, 78, 80, 81, 84, 88, 102, 112, 138, 141, 143, 145.
 
-> FINAL: TRIUNFO LIMPIO. Melonie se vuelve la fruta más rica de Frutilandia con un sabor que no le cuesta la libertad a nadie. El Crono-3000 termina en un museo.
+> FINAL: TRIUNFO LIMPIO. Naranjo se vuelve la fruta más rica de Frutilandia con un sabor que no le cuesta la libertad a nadie. El Crono-3000 termina en un museo.
 
 ## SÁLVESE QUIEN PUEDA
 
-**Personaje:** Melonie · **Decisiones:** 102 · **Nodo final:** `f_z_huida`
+**Personaje:** Melonie · **Decisiones:** 107 · **Nodo final:** `f_z_huida`
 
 **Secuencia de números:**
 
 ```
-3 3 1 2 3 1 4 4 2 1 2 1 3 1 1 1 1 3 3 2 3 2 1 2 1 2 3 3 2 4 5 1 3 5 1 4 2 1 2 2 2 1 1 1 3 2 1 1 2 2 1 3 3 1 2 3 2 3 2 3 2 2 1 1 6 1 4 4 3 4 3 3 2 2 2 3 2 2 2 2 4 3 4 3 3 2 3 2 2 2 2 2 2 3 2 2 2 3 1 3 2 1 3
+3 1 2 2 3 1 1 2 2 2 3 1 1 4 2 1 1 3 2 1 4 1 3 2 2 2 2 3 4 2 3 6 3 2 4 2 4 4 1 5 1 2 2 1 3 5 3 2 3 4 4 4 1 3 2 1 2 1 1 1 2 2 3 3 1 3 1 2 2 3 2 1 1 4 2 2 3 4 4 4 2 3 2 2 1 2 4 3 2 2 1 2 3 3 4 1 1 3 3 1 2 2 1 1 3 4 2 3
 ```
 
-**Pasos que requieren C en la interfaz:** 7, 8, 27, 28, 30, 31, 34, 36, 65, 67, 68, 76, 81, 83.
+**Pasos que requieren C en la interfaz:** 11, 14, 21, 29, 32, 35, 37, 38, 40, 46, 50, 51, 52, 74, 78, 79, 80, 87, 95, 106.
 
 > FINAL: SÁLVESE QUIEN PUEDA. Melonie escapa en el camión. Por el retrovisor, Frutilandia se cubre de escarcha.
 
@@ -284,7 +284,7 @@ El esquema general se conserva en `rutas.png` y `rutas.pdf`. `rutas.json` permit
 
 **Pasos que requieren C en la interfaz:** 2, 3, 6, 7, 9, 11, 23, 29, 41, 47, 51.
 
-> FINAL: NEGOCIO REDONDO. El nuevo local de Cocardo se llena todos los días. No es famoso ni millonario, pero duerme de corrido.
+> FINAL: NEGOCIO REDONDO. El nuevo local de Cocardo se llena todos los días. Sin fama ni millones, pero duerme de corrido.
 
 ## CIUDADANO EJEMPLAR
 
@@ -298,7 +298,7 @@ El esquema general se conserva en `rutas.png` y `rutas.pdf`. `rutas.json` permit
 
 **Pasos que requieren C en la interfaz:** 2, 10, 11, 13, 20, 21, 22, 31, 43, 47, 48, 49, 51.
 
-> FINAL: CIUDADANO EJEMPLAR. Melonie pasa de casi villano a héroe del pueblo.
+> FINAL: CIUDADANO EJEMPLAR. Melonie pasa de casi villana del cuento a orgullo del pueblo.
 
 ## GAME OVER
 

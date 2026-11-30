@@ -327,7 +327,7 @@
       {
         "nodo": "c1_06",
         "opcion": 3,
-        "texto": "Quedarte paralizado del susto",
+        "texto": "Quedarte sin poder moverte del susto",
         "accion": null,
         "destino": "c1_07"
       },
@@ -1034,7 +1034,7 @@
       {
         "nodo": "c4_07",
         "opcion": 2,
-        "texto": "Declararte inocente y defenderte solo",
+        "texto": "Declararte inocente y defenderte sin abogado",
         "accion": null,
         "destino": "c4_j1"
       },
@@ -1090,7 +1090,7 @@
       {
         "nodo": "c5_01",
         "opcion": 1,
-        "texto": "Hacerte su amigo",
+        "texto": "Ganarte su amistad",
         "accion": null,
         "destino": "c5_d1"
       },
@@ -1417,7 +1417,7 @@
       {
         "nodo": "c1_l1",
         "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "texto": "Limpiar todo sin ayuda",
         "accion": null,
         "destino": "c1_l2"
       },
@@ -1501,7 +1501,7 @@
       {
         "nodo": "c1_06",
         "opcion": 3,
-        "texto": "Quedarte paralizado del susto",
+        "texto": "Quedarte sin poder moverte del susto",
         "accion": null,
         "destino": "c1_07"
       },
@@ -2444,7 +2444,7 @@
       {
         "nodo": "c1_l1",
         "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "texto": "Limpiar todo sin ayuda",
         "accion": null,
         "destino": "c1_l2"
       },
@@ -2759,7 +2759,7 @@
       {
         "nodo": "c2_09",
         "opcion": 2,
-        "texto": "Ponerte nervioso y tartamudear",
+        "texto": "Tartamudear de los nervios",
         "accion": null,
         "destino": "c2_mo1"
       },
@@ -2934,7 +2934,7 @@
       {
         "nodo": "c2_fin4",
         "opcion": 1,
-        "texto": "Sentirte orgulloso",
+        "texto": "Sentir orgullo",
         "accion": null,
         "destino": "c3_01"
       },
@@ -3263,7 +3263,7 @@
       {
         "nodo": "c4_07",
         "opcion": 2,
-        "texto": "Declararte inocente y defenderte solo",
+        "texto": "Declararte inocente y defenderte sin abogado",
         "accion": null,
         "destino": "c4_j1"
       },
@@ -3326,7 +3326,7 @@
       {
         "nodo": "c5_01",
         "opcion": 1,
-        "texto": "Hacerte su amigo",
+        "texto": "Ganarte su amistad",
         "accion": null,
         "destino": "c5_d1"
       },
@@ -3692,7 +3692,7 @@
       {
         "nodo": "c1_l1",
         "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "texto": "Limpiar todo sin ayuda",
         "accion": null,
         "destino": "c1_l2"
       },
@@ -4203,7 +4203,7 @@
       {
         "nodo": "c2_fin4",
         "opcion": 1,
-        "texto": "Sentirte orgulloso",
+        "texto": "Sentir orgullo",
         "accion": null,
         "destino": "c3_01"
       },
@@ -4820,7 +4820,7 @@
       {
         "nodo": "c1_m5",
         "opcion": 1,
-        "texto": "Despertar emocionado",
+        "texto": "Despertar con emoción",
         "accion": null,
         "destino": "c1_02"
       },
@@ -5653,7 +5653,7 @@
       {
         "nodo": "c5_01",
         "opcion": 1,
-        "texto": "Hacerte su amigo",
+        "texto": "Ganarte su amistad",
         "accion": null,
         "destino": "c5_d1"
       },
@@ -5667,7 +5667,7 @@
       {
         "nodo": "c5_d2",
         "opcion": 3,
-        "texto": "Hacer ejercicio solo",
+        "texto": "Hacer ejercicio por tu cuenta",
         "accion": null,
         "destino": "c5_d3"
       },
@@ -5878,189 +5878,199 @@
   },
   {
     "final": "f_congelado",
-    "personaje": "Melonie",
-    "decisiones": 152,
+    "personaje": "Naranjo",
+    "decisiones": 155,
     "secuencia": [
+      4,
+      3,
+      2,
+      3,
+      1,
+      1,
+      2,
+      2,
       3,
       1,
       2,
+      2,
+      4,
+      2,
       3,
-      1,
-      2,
-      1,
-      1,
-      2,
-      1,
-      1,
-      2,
       4,
       1,
       1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      3,
+      3,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      3,
+      2,
+      2,
+      1,
+      1,
       3,
       2,
       3,
+      3,
       1,
+      2,
+      1,
+      2,
+      3,
+      2,
+      2,
       1,
       2,
       2,
-      2,
+      3,
+      3,
+      3,
+      3,
+      3,
       1,
+      1,
+      2,
       2,
       4,
-      3,
-      1,
-      4,
-      2,
-      1,
-      2,
-      1,
-      2,
-      4,
-      1,
-      3,
-      4,
-      4,
-      4,
       2,
       1,
       3,
       3,
-      3,
-      4,
-      4,
-      4,
-      2,
-      1,
-      1,
-      1,
-      3,
-      2,
-      2,
-      2,
-      1,
-      3,
-      3,
-      1,
-      2,
-      1,
-      2,
-      2,
       5,
       2,
-      4,
-      2,
-      1,
-      1,
-      4,
-      1,
       3,
-      1,
+      2,
       1,
       3,
       3,
       4,
-      4,
-      2,
+      1,
       3,
       2,
       1,
       4,
+      4,
+      3,
+      1,
+      3,
       3,
       3,
       1,
       2,
+      3,
+      4,
       1,
-      2,
-      3,
-      3,
       1,
+      4,
       3,
       2,
-      3,
-      3,
       2,
-      3,
-      4,
-      3,
-      4,
-      2,
-      4,
-      4,
-      4,
-      4,
       1,
       1,
       3,
       4,
-      1,
-      2,
-      2,
       2,
       2,
       1,
+      1,
+      4,
+      1,
+      1,
+      2,
       2,
       3,
+      3,
       1,
+      4,
+      1,
+      4,
+      4,
       2,
+      1,
+      1,
+      3,
+      1,
+      5,
+      1,
+      1,
       2,
       1,
       1,
       1,
       4,
-      2,
       1,
-      3,
-      2,
-      1,
-      1,
-      1,
-      3,
       4,
       3,
       2,
-      1,
+      2,
+      3,
+      3,
+      2,
+      2,
+      4,
+      2,
+      3,
+      3,
       2,
       2,
       3,
-      1,
-      2,
-      1,
+      3,
       2,
       3,
-      1,
-      3,
-      3,
       3,
       1,
+      1,
       3,
+      1,
+      1,
+      2,
       3
     ],
     "pasos": [
       {
         "nodo": 1,
-        "opcion": 3,
-        "texto": "Melonie, el melón: la más resistente (120 de vida), trae su teléfono",
+        "opcion": 4,
+        "texto": "Naranjo, la naranja: pura energía, casi sin dinero, con bicicleta y copia de llaves",
         "accion": null,
         "destino": "c1_01"
       },
       {
         "nodo": "c1_01",
-        "opcion": 1,
-        "texto": "Darle un abono de 100 monedas",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c1_01"
+      },
+      {
+        "nodo": "c1_01",
+        "opcion": 2,
+        "texto": "Esconderte debajo del puesto",
         "accion": null,
         "destino": "c1_m1"
       },
       {
         "nodo": "c1_m1",
-        "opcion": 2,
-        "texto": "Cobrarle",
+        "opcion": 3,
+        "texto": "Regalárselo",
         "accion": null,
         "destino": "c1_m2"
       },
       {
         "nodo": "c1_m2",
-        "opcion": 3,
-        "texto": "Cerrar temprano",
+        "opcion": 1,
+        "texto": "Bajar tus precios",
         "accion": null,
         "destino": "c1_m3"
       },
@@ -6080,15 +6090,22 @@
       },
       {
         "nodo": "c1_m5",
-        "opcion": 1,
-        "texto": "Despertar emocionado",
+        "opcion": 2,
+        "texto": "Ignorar el sueño",
         "accion": null,
         "destino": "c1_02"
       },
       {
         "nodo": "c1_02",
+        "opcion": 3,
+        "texto": "Decirle que lo vas a pensar",
+        "accion": null,
+        "destino": "c1_02b"
+      },
+      {
+        "nodo": "c1_02b",
         "opcion": 1,
-        "texto": "Aceptar a Cereza como socia",
+        "texto": "Contratarla como cajera",
         "accion": null,
         "destino": "c1_03"
       },
@@ -6101,30 +6118,37 @@
       },
       {
         "nodo": "c1_l1",
-        "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "opcion": 2,
+        "texto": "Dejarlo así",
         "accion": null,
         "destino": "c1_l2"
       },
       {
         "nodo": "c1_l2",
-        "opcion": 1,
-        "texto": "Leerlo",
+        "opcion": 4,
+        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
+        "accion": "trabajar",
+        "destino": "c1_l2"
+      },
+      {
+        "nodo": "c1_l2",
+        "opcion": 2,
+        "texto": "Vendérselo a un anticuario",
         "accion": null,
         "destino": "c1_l3"
       },
       {
         "nodo": "c1_l3",
-        "opcion": 2,
-        "texto": "Reírte",
+        "opcion": 3,
+        "texto": "Darle las gracias",
         "accion": null,
         "destino": "c1_04"
       },
       {
         "nodo": "c1_04",
         "opcion": 4,
-        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
-        "accion": "trabajar",
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c1_04"
       },
       {
@@ -6137,28 +6161,28 @@
       {
         "nodo": "c1_05",
         "opcion": 1,
-        "texto": "Pedirle consejo a Cereza",
+        "texto": "Experimentar toda la noche con recetas",
         "accion": null,
         "destino": "c1_r1"
       },
       {
         "nodo": "c1_r1",
-        "opcion": 3,
-        "texto": "Tirarla",
+        "opcion": 2,
+        "texto": "Regalar muestras",
         "accion": null,
         "destino": "c1_r2"
       },
       {
         "nodo": "c1_r2",
-        "opcion": 2,
-        "texto": "Tratarlo como a cualquiera",
+        "opcion": 1,
+        "texto": "Reconocerlo y darle trato VIP",
         "accion": null,
         "destino": "c1_r3"
       },
       {
         "nodo": "c1_r3",
-        "opcion": 3,
-        "texto": "Ignorarlo",
+        "opcion": 1,
+        "texto": "Revisarlo con cuidado",
         "accion": null,
         "destino": "c1_r4"
       },
@@ -6192,30 +6216,16 @@
       },
       {
         "nodo": "c1_08",
-        "opcion": 2,
-        "texto": "Contárselo a Cereza",
-        "accion": null,
-        "destino": "c1_08c"
-      },
-      {
-        "nodo": "c1_08c",
         "opcion": 1,
-        "texto": "Hacerla jurar que guardará el secreto",
+        "texto": "Raspar un litro de escarcha y venderlo",
         "accion": null,
         "destino": "c1_09"
       },
       {
         "nodo": "c1_09",
-        "opcion": 2,
-        "texto": "Cobrar carísimo",
+        "opcion": 3,
+        "texto": "Regalar muestras para hacerte fama",
         "accion": null,
-        "destino": "c1_10"
-      },
-      {
-        "nodo": "c1_10",
-        "opcion": 4,
-        "texto": "[Descanso] Dormir un rato (+40 energia)",
-        "accion": "dormir",
         "destino": "c1_10"
       },
       {
@@ -6234,14 +6244,7 @@
       },
       {
         "nodo": "c1_d1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_d1"
-      },
-      {
-        "nodo": "c1_d1",
-        "opcion": 2,
+        "opcion": 1,
         "texto": "Rechazarlo",
         "accion": null,
         "destino": "c1_d2"
@@ -6256,70 +6259,49 @@
       {
         "nodo": "c1_d3",
         "opcion": 2,
-        "texto": "Ahorrar",
+        "texto": "Invitarles una nieve a tus vecinos",
         "accion": null,
         "destino": "c1_11"
       },
       {
         "nodo": "c1_11",
-        "opcion": 1,
-        "texto": "Empezar a pensar en quién sería buen... sabor",
+        "opcion": 3,
+        "texto": "Irte a dormir",
         "accion": null,
         "destino": "c2_01"
       },
       {
         "nodo": "c2_01",
-        "opcion": 2,
-        "texto": "Darle una nieve gratis y despedirla",
+        "opcion": 1,
+        "texto": "Invitarla a un «tour exclusivo» por el sótano",
+        "accion": null,
+        "destino": "c2_02"
+      },
+      {
+        "nodo": "c2_02",
+        "opcion": 3,
+        "texto": "Arrepentirte y regresarla a la tienda",
         "accion": null,
         "destino": "c2_du1"
       },
       {
         "nodo": "c2_du1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_du1"
-      },
-      {
-        "nodo": "c2_du1",
-        "opcion": 1,
-        "texto": "Lanzar una promoción para influencers",
+        "opcion": 2,
+        "texto": "Poner un límite de clientes",
         "accion": null,
         "destino": "c2_du2"
       },
       {
         "nodo": "c2_du2",
-        "opcion": 3,
-        "texto": "Comprarle el video original",
+        "opcion": 2,
+        "texto": "Hacerte el desentendido",
         "accion": null,
         "destino": "c2_du3"
       },
       {
         "nodo": "c2_du3",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_du3"
-      },
-      {
-        "nodo": "c2_du3",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_du3"
-      },
-      {
-        "nodo": "c2_du3",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_du3"
-      },
-      {
-        "nodo": "c2_du3",
-        "opcion": 2,
-        "texto": "Ignorar el trend",
+        "opcion": 1,
+        "texto": "Grabar un video con un sótano falso lleno de cajas",
         "accion": null,
         "destino": "c2_04"
       },
@@ -6339,8 +6321,8 @@
       },
       {
         "nodo": "c2_p2",
-        "opcion": 3,
-        "texto": "Ofrecerle trabajo contigo",
+        "opcion": 2,
+        "texto": "Mostrarle la cocina de arriba",
         "accion": null,
         "destino": "c2_p4"
       },
@@ -6353,29 +6335,8 @@
       },
       {
         "nodo": "c2_07",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_07"
-      },
-      {
-        "nodo": "c2_07",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_07"
-      },
-      {
-        "nodo": "c2_07",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_07"
-      },
-      {
-        "nodo": "c2_07",
-        "opcion": 2,
-        "texto": "Mentirle: «Es una receta de mi abuela»",
+        "opcion": 3,
+        "texto": "Cambiar de tema",
         "accion": null,
         "destino": "c2_gu1"
       },
@@ -6388,8 +6349,8 @@
       },
       {
         "nodo": "c2_gu2",
-        "opcion": 1,
-        "texto": "Revisar si falta algo",
+        "opcion": 2,
+        "texto": "Dormir esa noche en la nevería",
         "accion": null,
         "destino": "c2_gu3"
       },
@@ -6402,15 +6363,22 @@
       },
       {
         "nodo": "c2_gu4",
-        "opcion": 3,
-        "texto": "Llevarla al sótano... y dejarla ahí",
+        "opcion": 2,
+        "texto": "Negarte",
         "accion": null,
         "destino": "c2_08"
       },
       {
         "nodo": "c2_08",
+        "opcion": 3,
+        "texto": "Invitarla a ver el sótano «para que no haya dudas»",
+        "accion": null,
+        "destino": "c2_09b"
+      },
+      {
+        "nodo": "c2_09b",
         "opcion": 2,
-        "texto": "Correrla de la nevería",
+        "texto": "Confesar todo y pedirle ayuda para salir de esto",
         "accion": null,
         "destino": "c2_mo1"
       },
@@ -6423,22 +6391,22 @@
       },
       {
         "nodo": "c2_mo2",
-        "opcion": 2,
-        "texto": "Decir que son pruebas de recetas",
+        "opcion": 1,
+        "texto": "Decir que son colorantes",
         "accion": null,
         "destino": "c2_mo3"
       },
       {
         "nodo": "c2_mo3",
-        "opcion": 1,
-        "texto": "Negarte",
+        "opcion": 2,
+        "texto": "Decirle que lo vas a pensar",
         "accion": null,
         "destino": "c2_mo4"
       },
       {
         "nodo": "c2_mo4",
-        "opcion": 3,
-        "texto": "Decirle que no pierda la esperanza",
+        "opcion": 2,
+        "texto": "Servirle una nieve de fresa",
         "accion": null,
         "destino": "c2_10"
       },
@@ -6451,16 +6419,30 @@
       },
       {
         "nodo": "c2_li1",
-        "opcion": 1,
-        "texto": "Atenderlo",
+        "opcion": 3,
+        "texto": "Ofrecerle una nieve",
         "accion": null,
         "destino": "c2_li2"
       },
       {
         "nodo": "c2_li2",
-        "opcion": 2,
-        "texto": "Rechazar",
+        "opcion": 3,
+        "texto": "Aceptar, pero pedir la mitad de la taquilla",
         "accion": null,
+        "destino": "c2_li3"
+      },
+      {
+        "nodo": "c2_li3",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_li3"
+      },
+      {
+        "nodo": "c2_li3",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c2_li3"
       },
       {
@@ -6472,23 +6454,16 @@
       },
       {
         "nodo": "c2_li4",
-        "opcion": 2,
-        "texto": "Quemarla",
+        "opcion": 1,
+        "texto": "Guardar la nota",
         "accion": null,
         "destino": "c2_13"
       },
       {
         "nodo": "c2_13",
         "opcion": 2,
-        "texto": "Mandar a Cereza en tu lugar",
+        "texto": "Rechazar la entrevista",
         "accion": null,
-        "destino": "c2_tv1"
-      },
-      {
-        "nodo": "c2_tv1",
-        "opcion": 5,
-        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
-        "accion": "curar",
         "destino": "c2_tv1"
       },
       {
@@ -6521,50 +6496,50 @@
       },
       {
         "nodo": "c2_14",
-        "opcion": 1,
-        "texto": "Pagar el recibo (120 monedas)",
+        "opcion": 3,
+        "texto": "Apagar el congelador por las noches",
         "accion": null,
         "destino": "c2_luz1"
       },
       {
         "nodo": "c2_luz1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_luz1"
-      },
-      {
-        "nodo": "c2_luz1",
-        "opcion": 1,
-        "texto": "Ponerle ventiladores",
+        "opcion": 3,
+        "texto": "Echarle agua",
         "accion": null,
         "destino": "c2_luz2"
       },
       {
         "nodo": "c2_luz2",
-        "opcion": 3,
-        "texto": "Decirle al inspector que es un congelador industrial",
+        "opcion": 5,
+        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
+        "accion": "curar",
+        "destino": "c2_luz2"
+      },
+      {
+        "nodo": "c2_luz2",
+        "opcion": 2,
+        "texto": "Sobornar al inspector",
         "accion": null,
         "destino": "c2_15"
       },
       {
         "nodo": "c2_15",
-        "opcion": 1,
-        "texto": "Ignorarlo y volver a dormir",
+        "opcion": 3,
+        "texto": "Tomarte un té de tila",
         "accion": null,
         "destino": "c2_fin1"
       },
       {
         "nodo": "c2_fin1",
-        "opcion": 1,
-        "texto": "Hospedarlo en tu casa",
+        "opcion": 2,
+        "texto": "Mandarlo a un hotel",
         "accion": null,
         "destino": "c2_fin2"
       },
       {
         "nodo": "c2_fin2",
-        "opcion": 3,
-        "texto": "Cambiar de tema",
+        "opcion": 1,
+        "texto": "Decir que guardas helado carísimo",
         "accion": null,
         "destino": "c2_fin3"
       },
@@ -6577,30 +6552,30 @@
       },
       {
         "nodo": "c2_fin4",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_fin4"
-      },
-      {
-        "nodo": "c2_fin4",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_fin4"
-      },
-      {
-        "nodo": "c2_fin4",
-        "opcion": 2,
-        "texto": "Sentir culpa",
+        "opcion": 3,
+        "texto": "Brindar con nieve",
         "accion": null,
         "destino": "c3_01"
       },
       {
         "nodo": "c3_01",
-        "opcion": 3,
-        "texto": "Esconderte en el baño",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_01"
+      },
+      {
+        "nodo": "c3_01",
+        "opcion": 1,
+        "texto": "Ofrecerle una nieve de cortesía",
         "accion": null,
+        "destino": "c3_i1"
+      },
+      {
+        "nodo": "c3_i1",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c3_i1"
       },
       {
@@ -6626,6 +6601,13 @@
       },
       {
         "nodo": "c3_i3",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_i3"
+      },
+      {
+        "nodo": "c3_i3",
         "opcion": 3,
         "texto": "Hablar del clima",
         "accion": null,
@@ -6633,9 +6615,30 @@
       },
       {
         "nodo": "c3_i4",
-        "opcion": 3,
-        "texto": "Pegarla en la pared",
+        "opcion": 1,
+        "texto": "Guardar la tarjeta",
         "accion": null,
+        "destino": "c3_02"
+      },
+      {
+        "nodo": "c3_02",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_02"
+      },
+      {
+        "nodo": "c3_02",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_02"
+      },
+      {
+        "nodo": "c3_02",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c3_02"
       },
       {
@@ -6654,23 +6657,37 @@
       },
       {
         "nodo": "c3_v1",
-        "opcion": 1,
-        "texto": "Unirte al comité",
+        "opcion": 3,
+        "texto": "Mandarles nieve gratis a la junta",
         "accion": null,
         "destino": "c3_v2"
       },
       {
         "nodo": "c3_v2",
-        "opcion": 2,
-        "texto": "Cerrar las cortinas",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_v2"
+      },
+      {
+        "nodo": "c3_v2",
+        "opcion": 1,
+        "texto": "Salir a hablar con ellos",
         "accion": null,
         "destino": "c3_v3"
       },
       {
         "nodo": "c3_v3",
-        "opcion": 3,
-        "texto": "Regalarle una nieve",
+        "opcion": 1,
+        "texto": "Preguntarle qué secretos",
         "accion": null,
+        "destino": "c3_v4"
+      },
+      {
+        "nodo": "c3_v4",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c3_v4"
       },
       {
@@ -6682,22 +6699,29 @@
       },
       {
         "nodo": "c3_05",
-        "opcion": 1,
-        "texto": "Rentar un generador de emergencia (80 monedas)",
+        "opcion": 2,
+        "texto": "Cubrir el congelador con cobijas y hielo",
         "accion": null,
         "destino": "c3_06"
       },
       {
         "nodo": "c3_06",
-        "opcion": 3,
-        "texto": "No darle importancia",
+        "opcion": 2,
+        "texto": "Seguirla a escondidas cuando salga",
+        "accion": null,
+        "destino": "c3_08"
+      },
+      {
+        "nodo": "c3_08",
+        "opcion": 1,
+        "texto": "Acercarte a escuchar",
         "accion": null,
         "destino": "c3_c1"
       },
       {
         "nodo": "c3_c1",
-        "opcion": 2,
-        "texto": "Ignorarlo",
+        "opcion": 1,
+        "texto": "Preguntarle de dónde sacó el dinero",
         "accion": null,
         "destino": "c3_c2"
       },
@@ -6710,8 +6734,15 @@
       },
       {
         "nodo": "c3_c3",
-        "opcion": 3,
-        "texto": "Ir a la imprenta",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_c3"
+      },
+      {
+        "nodo": "c3_c3",
+        "opcion": 2,
+        "texto": "Tirarlo",
         "accion": null,
         "destino": "c3_c4"
       },
@@ -6724,22 +6755,15 @@
       },
       {
         "nodo": "c3_09",
-        "opcion": 3,
-        "texto": "Subir los precios al doble",
+        "opcion": 1,
+        "texto": "Raspar más seguido, aunque se dañe el hielo",
         "accion": null,
         "destino": "c3_s1"
       },
       {
         "nodo": "c3_s1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c3_s1"
-      },
-      {
-        "nodo": "c3_s1",
-        "opcion": 3,
-        "texto": "Agregarle colorante",
+        "opcion": 1,
+        "texto": "Darle un descanso al congelador",
         "accion": null,
         "destino": "c3_s2"
       },
@@ -6752,37 +6776,9 @@
       },
       {
         "nodo": "c3_s2",
-        "opcion": 2,
-        "texto": "Darle otra",
+        "opcion": 1,
+        "texto": "Devolverle su dinero",
         "accion": null,
-        "destino": "c3_s3"
-      },
-      {
-        "nodo": "c3_s3",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c3_s3"
-      },
-      {
-        "nodo": "c3_s3",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c3_s3"
-      },
-      {
-        "nodo": "c3_s3",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c3_s3"
-      },
-      {
-        "nodo": "c3_s3",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
         "destino": "c3_s3"
       },
       {
@@ -6794,51 +6790,65 @@
       },
       {
         "nodo": "c3_10",
-        "opcion": 1,
+        "opcion": 2,
         "texto": "Cerrarle la puerta",
         "accion": null,
         "destino": "c3_11"
       },
       {
         "nodo": "c3_11",
-        "opcion": 3,
-        "texto": "Darle una patada",
+        "opcion": 2,
+        "texto": "Llamar a un técnico (60 monedas)",
         "accion": null,
         "destino": "c3_12"
       },
       {
         "nodo": "c3_12",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c3_12"
-      },
-      {
-        "nodo": "c3_12",
-        "opcion": 1,
-        "texto": "Aceptar una reunión",
+        "opcion": 3,
+        "texto": "Pedirle un adelanto",
         "accion": null,
         "destino": "c3_f1"
       },
       {
         "nodo": "c3_f1",
-        "opcion": 2,
+        "opcion": 3,
         "texto": "Dejar que él pague",
         "accion": null,
         "destino": "c3_f2"
       },
       {
         "nodo": "c3_f2",
-        "opcion": 2,
-        "texto": "Negarte",
+        "opcion": 1,
+        "texto": "Darle una receta falsa",
         "accion": null,
         "destino": "c3_f3"
       },
       {
         "nodo": "c3_f3",
-        "opcion": 2,
-        "texto": "Decir que sí en principio",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_f3"
+      },
+      {
+        "nodo": "c3_f3",
+        "opcion": 1,
+        "texto": "Pedir más tiempo",
         "accion": null,
+        "destino": "c3_13"
+      },
+      {
+        "nodo": "c3_13",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_13"
+      },
+      {
+        "nodo": "c3_13",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c3_13"
       },
       {
@@ -6857,8 +6867,8 @@
       },
       {
         "nodo": "c3_x1",
-        "opcion": 2,
-        "texto": "Ignorarla tú también",
+        "opcion": 1,
+        "texto": "Hablar con ella",
         "accion": null,
         "destino": "c3_x2"
       },
@@ -6878,8 +6888,22 @@
       },
       {
         "nodo": "c4_01",
-        "opcion": 2,
-        "texto": "Ignorarlas: será un pedido de Cereza",
+        "opcion": 5,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c4_01"
+      },
+      {
+        "nodo": "c4_01",
+        "opcion": 1,
+        "texto": "Abrir una caja",
+        "accion": null,
+        "destino": "c4_02"
+      },
+      {
+        "nodo": "c4_02",
+        "opcion": 1,
+        "texto": "Tirarlas al río ahora mismo",
         "accion": null,
         "destino": "c4_04"
       },
@@ -6900,7 +6924,7 @@
       {
         "nodo": "c5_01",
         "opcion": 1,
-        "texto": "Hacerte su amigo",
+        "texto": "Ganarte su amistad",
         "accion": null,
         "destino": "c5_d1"
       },
@@ -6914,28 +6938,35 @@
       {
         "nodo": "c5_d2",
         "opcion": 4,
-        "texto": "[Salud] Ir a la enfermeria (+20 vida)",
-        "accion": "curar",
+        "texto": "[Descanso] Comprar comida extra en la tiendita de la carcel (15 monedas, +25 energia)",
+        "accion": "comer",
         "destino": "c5_d2"
       },
       {
         "nodo": "c5_d2",
-        "opcion": 2,
-        "texto": "Mirar",
+        "opcion": 1,
+        "texto": "Jugar",
         "accion": null,
         "destino": "c5_d3"
       },
       {
         "nodo": "c5_d3",
-        "opcion": 1,
-        "texto": "Agradecerle",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar comida extra en la tiendita de la carcel (15 monedas, +25 energia)",
+        "accion": "comer",
+        "destino": "c5_d3"
+      },
+      {
+        "nodo": "c5_d3",
+        "opcion": 3,
+        "texto": "Pedirle que vigile a Cereza",
         "accion": null,
         "destino": "c5_d4"
       },
       {
         "nodo": "c5_d4",
-        "opcion": 3,
-        "texto": "Acusarlo con un guardia",
+        "opcion": 2,
+        "texto": "Rechazar",
         "accion": null,
         "destino": "c5_d5"
       },
@@ -6948,57 +6979,57 @@
       },
       {
         "nodo": "c5_02",
-        "opcion": 1,
-        "texto": "Jurar venganza",
+        "opcion": 3,
+        "texto": "Escribirle una carta",
         "accion": null,
         "destino": "c5_t1"
       },
       {
         "nodo": "c5_t1",
-        "opcion": 1,
-        "texto": "Apagar la tele",
+        "opcion": 3,
+        "texto": "Anotar todo lo que dicen",
         "accion": null,
         "destino": "c5_t2"
       },
       {
         "nodo": "c5_t2",
-        "opcion": 1,
-        "texto": "Reportar al oficial",
+        "opcion": 2,
+        "texto": "Rechazarlo",
         "accion": null,
         "destino": "c5_03"
       },
       {
         "nodo": "c5_03",
-        "opcion": 3,
-        "texto": "Usar el turno para estudiar las salidas",
+        "opcion": 2,
+        "texto": "Hacer lo mínimo",
         "accion": null,
         "destino": "c5_k1"
       },
       {
         "nodo": "c5_k1",
         "opcion": 4,
-        "texto": "[Salud] Ir a la enfermeria (+20 vida)",
-        "accion": "curar",
+        "texto": "[Descanso] Comprar comida extra en la tiendita de la carcel (15 monedas, +25 energia)",
+        "accion": "comer",
         "destino": "c5_k1"
       },
       {
         "nodo": "c5_k1",
-        "opcion": 3,
-        "texto": "Echarle chile de más",
+        "opcion": 2,
+        "texto": "Servirle lo de siempre",
         "accion": null,
         "destino": "c5_k2"
       },
       {
         "nodo": "c5_k2",
-        "opcion": 2,
-        "texto": "Negarte",
+        "opcion": 3,
+        "texto": "Pedirle más",
         "accion": null,
         "destino": "c5_k3"
       },
       {
         "nodo": "c5_k3",
-        "opcion": 1,
-        "texto": "Leerlo completo",
+        "opcion": 3,
+        "texto": "Regalárselo a Don Tamarindo",
         "accion": null,
         "destino": "c5_k4"
       },
@@ -7025,8 +7056,8 @@
       },
       {
         "nodo": "c5_r1",
-        "opcion": 1,
-        "texto": "Caminar junto al río",
+        "opcion": 3,
+        "texto": "Tomar una bicicleta abandonada",
         "accion": null,
         "destino": "c5_r2"
       },
@@ -7039,22 +7070,22 @@
       },
       {
         "nodo": "c5_r3",
-        "opcion": 1,
-        "texto": "La casa de Doña Ciruela",
+        "opcion": 3,
+        "texto": "Debajo del puente",
         "accion": null,
         "destino": "c5_r4"
       },
       {
         "nodo": "c5_r4",
-        "opcion": 2,
-        "texto": "Acercarte disfrazado",
+        "opcion": 3,
+        "texto": "Esperar a la madrugada",
         "accion": null,
         "destino": "c5_r5"
       },
       {
         "nodo": "c5_r5",
-        "opcion": 3,
-        "texto": "Escribir tu testamento",
+        "opcion": 1,
+        "texto": "Respirar hondo",
         "accion": null,
         "destino": "c5_07"
       },
@@ -7074,29 +7105,22 @@
       },
       {
         "nodo": "c5_s2",
-        "opcion": 3,
-        "texto": "Dejarlo",
+        "opcion": 1,
+        "texto": "Llevártelo",
         "accion": null,
         "destino": "c5_s3"
       },
       {
         "nodo": "c5_s3",
-        "opcion": 3,
-        "texto": "Abrirlo con la ganzúa de Don Tamarindo",
+        "opcion": 1,
+        "texto": "Romperlo con un martillo",
         "accion": null,
         "destino": "c5_08"
       },
       {
         "nodo": "c5_08",
-        "opcion": 1,
-        "texto": "Desconectar el congelador",
-        "accion": null,
-        "destino": "c5_10"
-      },
-      {
-        "nodo": "c5_10",
-        "opcion": 3,
-        "texto": "Señalar a Cereza: «¡Ella las volvió a encerrar!»",
+        "opcion": 2,
+        "texto": "Enfrentar a Cereza",
         "accion": null,
         "destino": "c5_11"
       },
@@ -7443,7 +7467,7 @@
       {
         "nodo": "c1_06",
         "opcion": 3,
-        "texto": "Quedarte paralizado del susto",
+        "texto": "Quedarte sin poder moverte del susto",
         "accion": null,
         "destino": "c1_07"
       },
@@ -7660,7 +7684,7 @@
       {
         "nodo": "c2_09",
         "opcion": 2,
-        "texto": "Ponerte nervioso y tartamudear",
+        "texto": "Tartamudear de los nervios",
         "accion": null,
         "destino": "c2_mo1"
       },
@@ -7849,7 +7873,7 @@
       {
         "nodo": "c2_fin4",
         "opcion": 1,
-        "texto": "Sentirte orgulloso",
+        "texto": "Sentir orgullo",
         "accion": null,
         "destino": "c3_01"
       },
@@ -8713,7 +8737,7 @@
       {
         "nodo": "g_03",
         "opcion": 2,
-        "texto": "Trabajar tú solo",
+        "texto": "Trabajar sin ayuda",
         "accion": null,
         "destino": "g_04"
       },
@@ -9039,7 +9063,7 @@
       {
         "nodo": "c1_m5",
         "opcion": 1,
-        "texto": "Despertar emocionado",
+        "texto": "Despertar con emoción",
         "accion": null,
         "destino": "c1_02"
       },
@@ -9571,7 +9595,7 @@
       {
         "nodo": "c2_fin4",
         "opcion": 1,
-        "texto": "Sentirte orgulloso",
+        "texto": "Sentir orgullo",
         "accion": null,
         "destino": "c3_01"
       },
@@ -10090,205 +10114,208 @@
   },
   {
     "final": "f_triunfo_limpio",
-    "personaje": "Melonie",
-    "decisiones": 154,
+    "personaje": "Naranjo",
+    "decisiones": 150,
     "secuencia": [
-      3,
+      4,
       1,
+      1,
+      4,
       2,
       1,
       3,
+      2,
+      1,
       1,
       2,
+      1,
+      2,
+      1,
+      1,
       3,
-      1,
-      2,
-      2,
       3,
       3,
       4,
-      1,
-      3,
-      3,
-      1,
-      3,
-      1,
-      1,
-      2,
       4,
-      1,
-      3,
       2,
-      1,
-      2,
-      2,
-      3,
       2,
       1,
+      2,
+      1,
+      4,
+      5,
+      4,
+      2,
+      1,
+      1,
+      1,
+      4,
       5,
       2,
+      4,
+      3,
       2,
       1,
+      3,
+      3,
       2,
+      2,
+      2,
+      2,
+      3,
+      2,
+      1,
+      1,
+      1,
+      1,
       3,
       1,
       1,
       1,
       1,
       4,
-      4,
-      4,
-      1,
-      1,
-      3,
-      1,
-      2,
-      2,
       2,
       2,
       3,
+      3,
+      4,
+      3,
+      3,
       1,
+      1,
+      2,
+      4,
+      1,
+      4,
+      1,
+      3,
+      2,
+      3,
+      3,
+      1,
+      2,
+      5,
+      1,
+      4,
+      4,
+      3,
+      2,
+      4,
+      3,
+      1,
+      2,
+      4,
+      1,
+      2,
+      2,
       1,
       1,
       1,
       2,
       2,
       1,
-      2,
-      1,
       1,
       2,
       1,
+      2,
+      4,
+      1,
+      3,
+      3,
+      3,
+      1,
+      1,
+      3,
+      2,
       3,
       5,
-      3,
-      3,
-      2,
-      2,
-      2,
-      3,
       1,
       2,
-      2,
-      3,
-      3,
-      4,
-      3,
       1,
-      3,
       3,
       2,
-      1,
-      1,
-      3,
       2,
       1,
       2,
       3,
-      2,
-      2,
-      1,
-      4,
-      3,
-      3,
-      3,
-      1,
-      2,
-      4,
-      1,
-      4,
-      6,
-      1,
-      2,
-      2,
-      3,
-      4,
-      4,
-      2,
-      3,
-      2,
-      1,
-      3,
-      2,
-      3,
-      2,
-      2,
-      3,
-      4,
-      1,
-      3,
       1,
       1,
-      2,
-      1,
-      2,
-      6,
-      4,
-      3,
-      1,
-      3,
-      2,
       4,
       2,
       2,
+      2,
+      1,
+      1,
+      3,
+      2,
+      2,
+      2,
+      1,
+      3,
+      2,
+      1,
+      4,
+      2,
       1,
       3,
       1,
-      1,
       3,
       2,
-      1,
-      1,
-      1,
-      2,
-      1,
-      2,
       3,
-      1,
-      1,
       2,
+      2,
+      2,
+      1,
+      1,
       1
     ],
     "pasos": [
       {
         "nodo": 1,
-        "opcion": 3,
-        "texto": "Melonie, el melón: la más resistente (120 de vida), trae su teléfono",
+        "opcion": 4,
+        "texto": "Naranjo, la naranja: pura energía, casi sin dinero, con bicicleta y copia de llaves",
         "accion": null,
         "destino": "c1_01"
       },
       {
         "nodo": "c1_01",
         "opcion": 1,
-        "texto": "Darle un abono de 100 monedas",
+        "texto": "Pedirle una semana más",
         "accion": null,
         "destino": "c1_m1"
       },
       {
         "nodo": "c1_m1",
-        "opcion": 2,
-        "texto": "Cobrarle",
+        "opcion": 1,
+        "texto": "Fiarle",
         "accion": null,
         "destino": "c1_m2"
       },
       {
         "nodo": "c1_m2",
-        "opcion": 1,
-        "texto": "Bajar tus precios",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c1_m2"
+      },
+      {
+        "nodo": "c1_m2",
+        "opcion": 2,
+        "texto": "Gritar ofertas más fuerte que ellos",
         "accion": null,
         "destino": "c1_m3"
       },
       {
         "nodo": "c1_m3",
-        "opcion": 3,
-        "texto": "Ponerle una cáscara de plátano en el camino",
+        "opcion": 1,
+        "texto": "Invitarle fruta picada",
         "accion": null,
         "destino": "c1_m4"
       },
       {
         "nodo": "c1_m4",
-        "opcion": 1,
-        "texto": "Esconderlos en el colchón",
+        "opcion": 3,
+        "texto": "Contarlos otra vez, por si acaso",
         "accion": null,
         "destino": "c1_m5"
       },
@@ -10301,71 +10328,36 @@
       },
       {
         "nodo": "c1_02",
-        "opcion": 3,
-        "texto": "Decirle que lo vas a pensar",
-        "accion": null,
-        "destino": "c1_02b"
-      },
-      {
-        "nodo": "c1_02b",
         "opcion": 1,
-        "texto": "Contratarla como cajera",
-        "accion": null,
-        "destino": "deuda_1"
-      },
-      {
-        "nodo": "deuda_1",
-        "opcion": 2,
-        "texto": "Pedirle más tiempo",
+        "texto": "Aceptar a Cereza como socia",
         "accion": null,
         "destino": "c1_03"
       },
       {
         "nodo": "c1_03",
-        "opcion": 2,
-        "texto": "Rentar la bodega vieja de la orilla (50 monedas)",
+        "opcion": 1,
+        "texto": "Rentar el local del centro (150 monedas)",
         "accion": null,
         "destino": "c1_l1"
       },
       {
         "nodo": "c1_l1",
-        "opcion": 3,
-        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
-        "accion": "trabajar",
-        "destino": "c1_l1"
-      },
-      {
-        "nodo": "c1_l1",
-        "opcion": 3,
-        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
-        "accion": "trabajar",
-        "destino": "c1_l1"
-      },
-      {
-        "nodo": "c1_l1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_l1"
-      },
-      {
-        "nodo": "c1_l1",
-        "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "opcion": 2,
+        "texto": "Dejarlo así",
         "accion": null,
         "destino": "c1_l2"
       },
       {
         "nodo": "c1_l2",
-        "opcion": 3,
-        "texto": "Tirarlo a la basura",
+        "opcion": 1,
+        "texto": "Leerlo",
         "accion": null,
         "destino": "c1_l3"
       },
       {
         "nodo": "c1_l3",
-        "opcion": 3,
-        "texto": "Darle las gracias",
+        "opcion": 2,
+        "texto": "Reírte",
         "accion": null,
         "destino": "c1_04"
       },
@@ -10378,50 +10370,64 @@
       },
       {
         "nodo": "c1_05",
-        "opcion": 3,
-        "texto": "[Descanso] Dormir un rato (+40 energia)",
-        "accion": "dormir",
-        "destino": "c1_05"
+        "opcion": 1,
+        "texto": "Pedirle consejo a Cereza",
+        "accion": null,
+        "destino": "deuda_1"
       },
       {
-        "nodo": "c1_05",
-        "opcion": 1,
-        "texto": "Experimentar toda la noche con recetas",
+        "nodo": "deuda_1",
+        "opcion": 3,
+        "texto": "Romper el recado",
         "accion": null,
         "destino": "c1_r1"
       },
       {
         "nodo": "c1_r1",
-        "opcion": 1,
-        "texto": "Venderla",
+        "opcion": 3,
+        "texto": "Tirarla",
         "accion": null,
         "destino": "c1_r2"
       },
       {
         "nodo": "c1_r2",
-        "opcion": 2,
-        "texto": "Tratarlo como a cualquiera",
+        "opcion": 3,
+        "texto": "Ofrecerle la nieve de pepino con chile",
         "accion": null,
         "destino": "c1_r3"
       },
       {
         "nodo": "c1_r3",
         "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
+        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
+        "accion": "trabajar",
         "destino": "c1_r3"
       },
       {
         "nodo": "c1_r3",
-        "opcion": 1,
-        "texto": "Revisarlo con cuidado",
+        "opcion": 4,
+        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
+        "accion": "trabajar",
+        "destino": "c1_r3"
+      },
+      {
+        "nodo": "c1_r3",
+        "opcion": 2,
+        "texto": "Darle un golpe",
+        "accion": null,
+        "destino": "deuda_2"
+      },
+      {
+        "nodo": "deuda_2",
+        "opcion": 2,
+        "texto": "Aguantar la golpiza",
         "accion": null,
         "destino": "c1_r4"
       },
       {
         "nodo": "c1_r4",
-        "opcion": 3,
-        "texto": "Guardarlas",
+        "opcion": 1,
+        "texto": "Regalarlas en el asilo",
         "accion": null,
         "destino": "c1_06"
       },
@@ -10441,57 +10447,92 @@
       },
       {
         "nodo": "c1_08",
+        "opcion": 4,
+        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
+        "accion": "trabajar",
+        "destino": "c1_08"
+      },
+      {
+        "nodo": "c1_08",
+        "opcion": 5,
+        "texto": "[Descanso] Dormir un rato (+40 energia)",
+        "accion": "dormir",
+        "destino": "c1_08"
+      },
+      {
+        "nodo": "c1_08",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c1_08"
+      },
+      {
+        "nodo": "c1_08",
         "opcion": 2,
-        "texto": "Tapar el congelador con una lona y no decidir hoy",
+        "texto": "Contárselo a Cereza",
+        "accion": null,
+        "destino": "c1_08c"
+      },
+      {
+        "nodo": "c1_08c",
+        "opcion": 1,
+        "texto": "Hacerla jurar que guardará el secreto",
         "accion": null,
         "destino": "c1_09"
       },
       {
         "nodo": "c1_09",
-        "opcion": 2,
-        "texto": "Cobrar carísimo",
+        "opcion": 1,
+        "texto": "Cobrar un precio justo",
         "accion": null,
         "destino": "c1_10"
       },
       {
         "nodo": "c1_10",
-        "opcion": 3,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_10"
-      },
-      {
-        "nodo": "c1_10",
-        "opcion": 2,
-        "texto": "Amenazarlo para que no vuelva",
+        "opcion": 1,
+        "texto": "Ofrecerle nieve gratis de por vida a cambio de la deuda",
         "accion": null,
         "destino": "c1_d1"
       },
       {
         "nodo": "c1_d1",
-        "opcion": 1,
-        "texto": "Contratarlo",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c1_d1"
+      },
+      {
+        "nodo": "c1_d1",
+        "opcion": 5,
+        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
+        "accion": "curar",
+        "destino": "c1_d1"
+      },
+      {
+        "nodo": "c1_d1",
+        "opcion": 2,
+        "texto": "Rechazarlo",
         "accion": null,
         "destino": "c1_d2"
       },
       {
         "nodo": "c1_d2",
-        "opcion": 5,
-        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
-        "accion": "curar",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c1_d2"
       },
       {
         "nodo": "c1_d2",
-        "opcion": 2,
-        "texto": "Evitarla",
+        "opcion": 3,
+        "texto": "Regalarle una nieve de fresa",
         "accion": null,
         "destino": "c1_d3"
       },
       {
         "nodo": "c1_d3",
         "opcion": 2,
-        "texto": "Ahorrar",
+        "texto": "Invitarles una nieve a tus vecinos",
         "accion": null,
         "destino": "c1_11"
       },
@@ -10504,8 +10545,8 @@
       },
       {
         "nodo": "c2_01",
-        "opcion": 2,
-        "texto": "Darle una nieve gratis y despedirla",
+        "opcion": 3,
+        "texto": "Prohibirle grabar y correrla",
         "accion": null,
         "destino": "c2_du1"
       },
@@ -10518,1240 +10559,29 @@
       },
       {
         "nodo": "c2_du2",
-        "opcion": 1,
-        "texto": "Pedirle que lo borre",
+        "opcion": 2,
+        "texto": "Hacerte el desentendido",
         "accion": null,
         "destino": "c2_du3"
       },
       {
         "nodo": "c2_du3",
-        "opcion": 1,
-        "texto": "Grabar un video con un sótano falso lleno de cajas",
+        "opcion": 2,
+        "texto": "Ignorar el trend",
         "accion": null,
         "destino": "c2_04"
       },
       {
         "nodo": "c2_04",
-        "opcion": 1,
-        "texto": "Decirle que ahora fabricas tu propio hielo",
-        "accion": null,
-        "destino": "c2_p1"
-      },
-      {
-        "nodo": "c2_p1",
-        "opcion": 1,
-        "texto": "Proponerle una alianza",
-        "accion": null,
-        "destino": "c2_p2"
-      },
-      {
-        "nodo": "c2_p2",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_p2"
-      },
-      {
-        "nodo": "c2_p2",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_p2"
-      },
-      {
-        "nodo": "c2_p2",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_p2"
-      },
-      {
-        "nodo": "c2_p2",
-        "opcion": 1,
-        "texto": "Seguirla en silencio",
-        "accion": null,
-        "destino": "c2_p3"
-      },
-      {
-        "nodo": "c2_p3",
-        "opcion": 1,
-        "texto": "Encerrarla en el Crono-3000",
-        "accion": null,
-        "destino": "c2_p4"
-      },
-      {
-        "nodo": "c2_p4",
-        "opcion": 3,
-        "texto": "Ir a hablar con él en persona",
-        "accion": null,
-        "destino": "c2_07"
-      },
-      {
-        "nodo": "c2_07",
-        "opcion": 1,
-        "texto": "Contarle absolutamente todo",
-        "accion": null,
-        "destino": "c2_gu1"
-      },
-      {
-        "nodo": "c2_gu1",
         "opcion": 2,
-        "texto": "Negarte",
+        "texto": "Pedirle que te ayude a bajar unas cajas al sótano",
         "accion": null,
-        "destino": "c2_gu2"
+        "destino": "c2_05"
       },
       {
-        "nodo": "c2_gu2",
+        "nodo": "c2_05",
         "opcion": 2,
-        "texto": "Dormir esa noche en la nevería",
-        "accion": null,
-        "destino": "c2_gu3"
-      },
-      {
-        "nodo": "c2_gu3",
-        "opcion": 2,
-        "texto": "Tirarlo",
-        "accion": null,
-        "destino": "c2_gu4"
-      },
-      {
-        "nodo": "c2_gu4",
-        "opcion": 2,
-        "texto": "Negarte",
-        "accion": null,
-        "destino": "c2_08"
-      },
-      {
-        "nodo": "c2_08",
-        "opcion": 3,
-        "texto": "Invitarla a ver el sótano «para que no haya dudas»",
-        "accion": null,
-        "destino": "c2_09b"
-      },
-      {
-        "nodo": "c2_09b",
-        "opcion": 1,
-        "texto": "Empujarla al congelador",
-        "accion": null,
-        "destino": "c2_mo1"
-      },
-      {
-        "nodo": "c2_mo1",
-        "opcion": 1,
-        "texto": "Perderla en el mercado",
-        "accion": null,
-        "destino": "c2_mo2"
-      },
-      {
-        "nodo": "c2_mo2",
-        "opcion": 1,
-        "texto": "Decir que son colorantes",
-        "accion": null,
-        "destino": "c2_mo3"
-      },
-      {
-        "nodo": "c2_mo3",
-        "opcion": 1,
-        "texto": "Negarte",
-        "accion": null,
-        "destino": "c2_mo4"
-      },
-      {
-        "nodo": "c2_mo4",
-        "opcion": 2,
-        "texto": "Servirle una nieve de fresa",
-        "accion": null,
-        "destino": "c2_10"
-      },
-      {
-        "nodo": "c2_10",
-        "opcion": 2,
-        "texto": "Conformarte con los sabores que ya tienes",
-        "accion": null,
-        "destino": "c2_li1"
-      },
-      {
-        "nodo": "c2_li1",
-        "opcion": 1,
-        "texto": "Atenderlo",
-        "accion": null,
-        "destino": "c2_li2"
-      },
-      {
-        "nodo": "c2_li2",
-        "opcion": 2,
-        "texto": "Rechazar",
-        "accion": null,
-        "destino": "c2_li3"
-      },
-      {
-        "nodo": "c2_li3",
-        "opcion": 1,
-        "texto": "Subir la música para tapar el zumbido",
-        "accion": null,
-        "destino": "c2_li4"
-      },
-      {
-        "nodo": "c2_li4",
-        "opcion": 1,
-        "texto": "Guardar la nota",
-        "accion": null,
-        "destino": "c2_13"
-      },
-      {
-        "nodo": "c2_13",
-        "opcion": 2,
-        "texto": "Rechazar la entrevista",
-        "accion": null,
-        "destino": "c2_tv1"
-      },
-      {
-        "nodo": "c2_tv1",
-        "opcion": 1,
-        "texto": "Recibirla en la tienda",
-        "accion": null,
-        "destino": "c2_tv2"
-      },
-      {
-        "nodo": "c2_tv2",
-        "opcion": 3,
-        "texto": "Hacerla firmar un contrato de confidencialidad",
-        "accion": null,
-        "destino": "c2_tv3"
-      },
-      {
-        "nodo": "c2_tv3",
-        "opcion": 5,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_tv3"
-      },
-      {
-        "nodo": "c2_tv3",
-        "opcion": 3,
-        "texto": "Donar parte de las ganancias",
-        "accion": null,
-        "destino": "c2_14"
-      },
-      {
-        "nodo": "c2_14",
-        "opcion": 3,
-        "texto": "Apagar el congelador por las noches",
-        "accion": null,
-        "destino": "c2_luz1"
-      },
-      {
-        "nodo": "c2_luz1",
-        "opcion": 2,
-        "texto": "Echarle agua",
-        "accion": null,
-        "destino": "c2_luz2"
-      },
-      {
-        "nodo": "c2_luz2",
-        "opcion": 2,
-        "texto": "Decirle al inspector que es un congelador industrial",
-        "accion": null,
-        "destino": "c2_15"
-      },
-      {
-        "nodo": "c2_15",
-        "opcion": 2,
-        "texto": "Bajar al sótano a verlas",
-        "accion": null,
-        "destino": "c2_16"
-      },
-      {
-        "nodo": "c2_16",
-        "opcion": 3,
-        "texto": "Hablarles y pedirles perdón",
-        "accion": null,
-        "destino": "c2_fin1"
-      },
-      {
-        "nodo": "c2_fin1",
-        "opcion": 1,
-        "texto": "Hospedarlo en tu casa",
-        "accion": null,
-        "destino": "c2_fin2"
-      },
-      {
-        "nodo": "c2_fin2",
-        "opcion": 2,
-        "texto": "Decir que hay ratas",
-        "accion": null,
-        "destino": "c2_fin3"
-      },
-      {
-        "nodo": "c2_fin3",
-        "opcion": 2,
-        "texto": "Rechazarlo",
-        "accion": null,
-        "destino": "deuda_1"
-      },
-      {
-        "nodo": "deuda_1",
-        "opcion": 3,
-        "texto": "Romper el recado",
-        "accion": null,
-        "destino": "c2_fin4"
-      },
-      {
-        "nodo": "c2_fin4",
-        "opcion": 3,
-        "texto": "Brindar con nieve",
-        "accion": null,
-        "destino": "c3_01"
-      },
-      {
-        "nodo": "c3_01",
-        "opcion": 4,
-        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
-        "accion": "trabajar",
-        "destino": "c3_01"
-      },
-      {
-        "nodo": "c3_01",
-        "opcion": 3,
-        "texto": "Esconderte en el baño",
-        "accion": null,
-        "destino": "c3_i1"
-      },
-      {
-        "nodo": "c3_i1",
-        "opcion": 1,
-        "texto": "«En mi casa, durmiendo»",
-        "accion": null,
-        "destino": "c3_i2"
-      },
-      {
-        "nodo": "c3_i2",
-        "opcion": 3,
-        "texto": "Decir que se perdieron",
-        "accion": null,
-        "destino": "c3_i3"
-      },
-      {
-        "nodo": "c3_i3",
-        "opcion": 3,
-        "texto": "Hablar del clima",
-        "accion": null,
-        "destino": "c3_i4"
-      },
-      {
-        "nodo": "c3_i4",
-        "opcion": 2,
-        "texto": "Romperla",
-        "accion": null,
-        "destino": "c3_02"
-      },
-      {
-        "nodo": "c3_02",
-        "opcion": 1,
-        "texto": "«Me dijo que se mudaba a otro pueblo»",
-        "accion": null,
-        "destino": "c3_03"
-      },
-      {
-        "nodo": "c3_03",
-        "opcion": 1,
-        "texto": "Dejarlo bajar",
-        "accion": null,
-        "destino": "c3_04"
-      },
-      {
-        "nodo": "c3_04",
-        "opcion": 3,
-        "texto": "Fingir un desmayo",
-        "accion": null,
-        "destino": "c3_v1"
-      },
-      {
-        "nodo": "c3_v1",
-        "opcion": 2,
-        "texto": "Ignorarlos",
-        "accion": null,
-        "destino": "c3_v2"
-      },
-      {
-        "nodo": "c3_v2",
-        "opcion": 1,
-        "texto": "Salir a hablar con ellos",
-        "accion": null,
-        "destino": "c3_v3"
-      },
-      {
-        "nodo": "c3_v3",
-        "opcion": 2,
-        "texto": "Soltarte",
-        "accion": null,
-        "destino": "c3_v4"
-      },
-      {
-        "nodo": "c3_v4",
-        "opcion": 3,
-        "texto": "Pintar encima una oferta",
-        "accion": null,
-        "destino": "c3_05"
-      },
-      {
-        "nodo": "c3_05",
-        "opcion": 2,
-        "texto": "Cubrir el congelador con cobijas y hielo",
-        "accion": null,
-        "destino": "c3_06"
-      },
-      {
-        "nodo": "c3_06",
-        "opcion": 2,
-        "texto": "Seguirla a escondidas cuando salga",
-        "accion": null,
-        "destino": "c3_08"
-      },
-      {
-        "nodo": "c3_08",
-        "opcion": 1,
-        "texto": "Acercarte a escuchar",
-        "accion": null,
-        "destino": "c3_c1"
-      },
-      {
-        "nodo": "c3_c1",
-        "opcion": 4,
-        "texto": "[Descanso] Dormir un rato (+40 energia)",
-        "accion": "dormir",
-        "destino": "c3_c1"
-      },
-      {
-        "nodo": "c3_c1",
-        "opcion": 3,
-        "texto": "Invitarlo a un café",
-        "accion": null,
-        "destino": "c3_c2"
-      },
-      {
-        "nodo": "c3_c2",
-        "opcion": 3,
-        "texto": "Agradecerle su esfuerzo",
-        "accion": null,
-        "destino": "c3_c3"
-      },
-      {
-        "nodo": "c3_c3",
-        "opcion": 3,
-        "texto": "Ir a la imprenta",
-        "accion": null,
-        "destino": "c3_c4"
-      },
-      {
-        "nodo": "c3_c4",
-        "opcion": 1,
-        "texto": "Rechazarlas",
-        "accion": null,
-        "destino": "c3_09"
-      },
-      {
-        "nodo": "c3_09",
-        "opcion": 2,
-        "texto": "Vender solo 100 conos al día",
-        "accion": null,
-        "destino": "c3_s1"
-      },
-      {
-        "nodo": "c3_s1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c3_s1"
-      },
-      {
-        "nodo": "c3_s1",
-        "opcion": 1,
-        "texto": "Darle un descanso al congelador",
-        "accion": null,
-        "destino": "c3_s2"
-      },
-      {
-        "nodo": "c3_s2",
-        "opcion": 4,
-        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
-        "accion": "trabajar",
-        "destino": "c3_s2"
-      },
-      {
-        "nodo": "c3_s2",
-        "opcion": 6,
-        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
-        "accion": "curar",
-        "destino": "c3_s2"
-      },
-      {
-        "nodo": "c3_s2",
-        "opcion": 1,
-        "texto": "Devolverle su dinero",
-        "accion": null,
-        "destino": "c3_s3"
-      },
-      {
-        "nodo": "c3_s3",
-        "opcion": 2,
-        "texto": "Subir el volumen de la radio",
-        "accion": null,
-        "destino": "c3_10"
-      },
-      {
-        "nodo": "c3_10",
-        "opcion": 2,
-        "texto": "Pedirle que te deje hojearlo un minuto",
-        "accion": null,
-        "destino": "c3_11"
-      },
-      {
-        "nodo": "c3_11",
-        "opcion": 3,
-        "texto": "Darle una patada",
-        "accion": null,
-        "destino": "c3_12"
-      },
-      {
-        "nodo": "c3_12",
-        "opcion": 4,
-        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
-        "accion": "trabajar",
-        "destino": "c3_12"
-      },
-      {
-        "nodo": "c3_12",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c3_12"
-      },
-      {
-        "nodo": "c3_12",
-        "opcion": 2,
-        "texto": "Rechazarlo",
-        "accion": null,
-        "destino": "c3_f1"
-      },
-      {
-        "nodo": "c3_f1",
-        "opcion": 3,
-        "texto": "[Descanso] Dormir un rato (+40 energia)",
-        "accion": "dormir",
-        "destino": "c3_f1"
-      },
-      {
-        "nodo": "c3_f1",
-        "opcion": 2,
-        "texto": "Dejar que él pague",
-        "accion": null,
-        "destino": "c3_f2"
-      },
-      {
-        "nodo": "c3_f2",
-        "opcion": 1,
-        "texto": "Darle una receta falsa",
-        "accion": null,
-        "destino": "c3_f3"
-      },
-      {
-        "nodo": "c3_f3",
-        "opcion": 3,
-        "texto": "Mostrarte desinteresado",
-        "accion": null,
-        "destino": "c3_13"
-      },
-      {
-        "nodo": "c3_13",
-        "opcion": 2,
-        "texto": "Seguir raspando",
-        "accion": null,
-        "destino": "c3_14"
-      },
-      {
-        "nodo": "c3_14",
-        "opcion": 3,
-        "texto": "Ofrecerle el 30%",
-        "accion": null,
-        "destino": "c3_x1"
-      },
-      {
-        "nodo": "c3_x1",
-        "opcion": 2,
-        "texto": "Ignorarla tú también",
-        "accion": null,
-        "destino": "c3_x2"
-      },
-      {
-        "nodo": "c3_x2",
-        "opcion": 2,
-        "texto": "Poner harina en el piso como trampa",
-        "accion": null,
-        "destino": "c3_x3"
-      },
-      {
-        "nodo": "c3_x3",
-        "opcion": 3,
-        "texto": "Tomarle fotos a las huellas",
-        "accion": null,
-        "destino": "c4_01"
-      },
-      {
-        "nodo": "c4_01",
-        "opcion": 4,
-        "texto": "Ya sabes qué son: tenderle una trampa a Cereza",
-        "accion": null,
-        "destino": "t_01"
-      },
-      {
-        "nodo": "t_01",
-        "opcion": 1,
-        "texto": "Hacer una llamada anónima a la policía",
-        "accion": null,
-        "destino": "t_02"
-      },
-      {
-        "nodo": "t_02",
-        "opcion": 3,
-        "texto": "Esa noche... añadir sabor cereza al menú",
-        "accion": null,
-        "destino": "t_a1"
-      },
-      {
-        "nodo": "t_a1",
-        "opcion": 1,
-        "texto": "Seguir igual",
-        "accion": null,
-        "destino": "t_a2"
-      },
-      {
-        "nodo": "t_a2",
-        "opcion": 1,
-        "texto": "Creerle",
-        "accion": null,
-        "destino": "t_a3"
-      },
-      {
-        "nodo": "t_a3",
-        "opcion": 2,
-        "texto": "Invitarle una nieve",
-        "accion": null,
-        "destino": "t_03"
-      },
-      {
-        "nodo": "t_03",
-        "opcion": 1,
-        "texto": "Firmar la franquicia",
-        "accion": null,
-        "destino": "t_s1"
-      },
-      {
-        "nodo": "t_s1",
-        "opcion": 2,
-        "texto": "Negarte",
-        "accion": null,
-        "destino": "t_s2"
-      },
-      {
-        "nodo": "t_s2",
-        "opcion": 6,
-        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
-        "accion": "curar",
-        "destino": "t_s2"
-      },
-      {
-        "nodo": "t_s2",
-        "opcion": 4,
-        "texto": "Ascender a la empleada más antigua",
-        "accion": null,
-        "destino": "t_s3"
-      },
-      {
-        "nodo": "t_s3",
-        "opcion": 3,
-        "texto": "Hacerla discreta",
-        "accion": null,
-        "destino": "t_s4"
-      },
-      {
-        "nodo": "t_s4",
-        "opcion": 1,
-        "texto": "Negarte rotundamente",
-        "accion": null,
-        "destino": "t_s5"
-      },
-      {
-        "nodo": "t_s5",
-        "opcion": 3,
-        "texto": "Comprarte un yate",
-        "accion": null,
-        "destino": "t_04"
-      },
-      {
-        "nodo": "t_04",
-        "opcion": 2,
-        "texto": "Invertir en un laboratorio de sabor sintético",
-        "accion": null,
-        "destino": "t_l1"
-      },
-      {
-        "nodo": "t_l1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "t_l1"
-      },
-      {
-        "nodo": "t_l1",
-        "opcion": 2,
-        "texto": "Mostrarle solo la fábrica",
-        "accion": null,
-        "destino": "t_l2"
-      },
-      {
-        "nodo": "t_l2",
-        "opcion": 2,
-        "texto": "Pedirle primero un plan por escrito",
-        "accion": null,
-        "destino": "t_l3"
-      },
-      {
-        "nodo": "t_l3",
-        "opcion": 1,
-        "texto": "Pedirle que siga",
-        "accion": null,
-        "destino": "t_l4"
-      },
-      {
-        "nodo": "t_l4",
-        "opcion": 3,
-        "texto": "Cambiar de tema",
-        "accion": null,
-        "destino": "t_l5"
-      },
-      {
-        "nodo": "t_l5",
-        "opcion": 1,
-        "texto": "Usar el sótano de una sucursal",
-        "accion": null,
-        "destino": "t_05"
-      },
-      {
-        "nodo": "t_05",
-        "opcion": 1,
-        "texto": "Aceptar la candidatura",
-        "accion": null,
-        "destino": "t_c1"
-      },
-      {
-        "nodo": "t_c1",
-        "opcion": 3,
-        "texto": "«Con {nombre}, el calor se acaba»",
-        "accion": null,
-        "destino": "t_c2"
-      },
-      {
-        "nodo": "t_c2",
-        "opcion": 2,
-        "texto": "Tú mismo",
-        "accion": null,
-        "destino": "t_c3"
-      },
-      {
-        "nodo": "t_c3",
-        "opcion": 1,
-        "texto": "Responder con un chiste",
-        "accion": null,
-        "destino": "t_c4"
-      },
-      {
-        "nodo": "t_c4",
-        "opcion": 1,
-        "texto": "Visitar todos los mercados",
-        "accion": null,
-        "destino": "t_c5"
-      },
-      {
-        "nodo": "t_c5",
-        "opcion": 1,
-        "texto": "Estudiar tus respuestas",
-        "accion": null,
-        "destino": "t_06"
-      },
-      {
-        "nodo": "t_06",
-        "opcion": 2,
-        "texto": "Atacar a Nopal: «¡Usted ni fruta es!»",
-        "accion": null,
-        "destino": "t_07"
-      },
-      {
-        "nodo": "t_07",
-        "opcion": 1,
-        "texto": "Demandarla",
-        "accion": null,
-        "destino": "t_p1"
-      },
-      {
-        "nodo": "t_p1",
-        "opcion": 2,
-        "texto": "No darle importancia",
-        "accion": null,
-        "destino": "t_p2"
-      },
-      {
-        "nodo": "t_p2",
-        "opcion": 3,
-        "texto": "[Descanso] Dormir un rato (+40 energia)",
-        "accion": "dormir",
-        "destino": "t_p2"
-      },
-      {
-        "nodo": "t_p2",
-        "opcion": 1,
-        "texto": "Responderle con la verdad",
-        "accion": null,
-        "destino": "t_p3"
-      },
-      {
-        "nodo": "t_p3",
-        "opcion": 1,
-        "texto": "Colaborar",
-        "accion": null,
-        "destino": "t_p4"
-      },
-      {
-        "nodo": "t_p4",
-        "opcion": 2,
-        "texto": "Trabajar más duro",
-        "accion": null,
-        "destino": "t_08"
-      },
-      {
-        "nodo": "t_08",
-        "opcion": 1,
-        "texto": "Liberar a todas las frutas y usar solo sabor sintético",
-        "accion": null,
-        "destino": "f_triunfo_limpio"
-      }
-    ]
-  },
-  {
-    "final": "f_z_huida",
-    "personaje": "Melonie",
-    "decisiones": 102,
-    "secuencia": [
-      3,
-      3,
-      1,
-      2,
-      3,
-      1,
-      4,
-      4,
-      2,
-      1,
-      2,
-      1,
-      3,
-      1,
-      1,
-      1,
-      1,
-      3,
-      3,
-      2,
-      3,
-      2,
-      1,
-      2,
-      1,
-      2,
-      3,
-      3,
-      2,
-      4,
-      5,
-      1,
-      3,
-      5,
-      1,
-      4,
-      2,
-      1,
-      2,
-      2,
-      2,
-      1,
-      1,
-      1,
-      3,
-      2,
-      1,
-      1,
-      2,
-      2,
-      1,
-      3,
-      3,
-      1,
-      2,
-      3,
-      2,
-      3,
-      2,
-      3,
-      2,
-      2,
-      1,
-      1,
-      6,
-      1,
-      4,
-      4,
-      3,
-      4,
-      3,
-      3,
-      2,
-      2,
-      2,
-      3,
-      2,
-      2,
-      2,
-      2,
-      4,
-      3,
-      4,
-      3,
-      3,
-      2,
-      3,
-      2,
-      2,
-      2,
-      2,
-      2,
-      2,
-      3,
-      2,
-      2,
-      2,
-      3,
-      1,
-      3,
-      2,
-      1,
-      3
-    ],
-    "pasos": [
-      {
-        "nodo": 1,
-        "opcion": 3,
-        "texto": "Melonie, el melón: la más resistente (120 de vida), trae su teléfono",
-        "accion": null,
-        "destino": "c1_01"
-      },
-      {
-        "nodo": "c1_01",
-        "opcion": 3,
-        "texto": "Esconderte debajo del puesto",
-        "accion": null,
-        "destino": "c1_m1"
-      },
-      {
-        "nodo": "c1_m1",
-        "opcion": 1,
-        "texto": "Fiarle",
-        "accion": null,
-        "destino": "c1_m2"
-      },
-      {
-        "nodo": "c1_m2",
-        "opcion": 2,
-        "texto": "Gritar ofertas más fuerte que ellos",
-        "accion": null,
-        "destino": "c1_m3"
-      },
-      {
-        "nodo": "c1_m3",
-        "opcion": 3,
-        "texto": "Ponerle una cáscara de plátano en el camino",
-        "accion": null,
-        "destino": "c1_m4"
-      },
-      {
-        "nodo": "c1_m4",
-        "opcion": 1,
-        "texto": "Esconderlos en el colchón",
-        "accion": null,
-        "destino": "c1_m5"
-      },
-      {
-        "nodo": "c1_m5",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_m5"
-      },
-      {
-        "nodo": "c1_m5",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_m5"
-      },
-      {
-        "nodo": "c1_m5",
-        "opcion": 2,
-        "texto": "Ignorar el sueño",
-        "accion": null,
-        "destino": "c1_02"
-      },
-      {
-        "nodo": "c1_02",
-        "opcion": 1,
-        "texto": "Aceptar a Cereza como socia",
-        "accion": null,
-        "destino": "c1_03"
-      },
-      {
-        "nodo": "c1_03",
-        "opcion": 2,
-        "texto": "Rentar la bodega vieja de la orilla (50 monedas)",
-        "accion": null,
-        "destino": "c1_l1"
-      },
-      {
-        "nodo": "c1_l1",
-        "opcion": 1,
-        "texto": "Limpiar todo tú solo",
-        "accion": null,
-        "destino": "c1_l2"
-      },
-      {
-        "nodo": "c1_l2",
-        "opcion": 3,
-        "texto": "Tirarlo a la basura",
-        "accion": null,
-        "destino": "c1_l3"
-      },
-      {
-        "nodo": "c1_l3",
-        "opcion": 1,
-        "texto": "Preguntarle qué le pasó",
-        "accion": null,
-        "destino": "c1_04"
-      },
-      {
-        "nodo": "c1_04",
-        "opcion": 1,
-        "texto": "Encenderlo en modo normal",
-        "accion": null,
-        "destino": "c1_05"
-      },
-      {
-        "nodo": "c1_05",
-        "opcion": 1,
-        "texto": "Pedirle consejo a Cereza",
-        "accion": null,
-        "destino": "c1_r1"
-      },
-      {
-        "nodo": "c1_r1",
-        "opcion": 1,
-        "texto": "Venderla",
-        "accion": null,
-        "destino": "c1_r2"
-      },
-      {
-        "nodo": "c1_r2",
-        "opcion": 3,
-        "texto": "Ofrecerle la nieve de pepino con chile",
-        "accion": null,
-        "destino": "c1_r3"
-      },
-      {
-        "nodo": "c1_r3",
-        "opcion": 3,
-        "texto": "Ignorarlo",
-        "accion": null,
-        "destino": "c1_r4"
-      },
-      {
-        "nodo": "c1_r4",
-        "opcion": 2,
-        "texto": "Venderlas a mitad de precio",
-        "accion": null,
-        "destino": "c1_06"
-      },
-      {
-        "nodo": "c1_06",
-        "opcion": 3,
-        "texto": "Quedarte paralizado del susto",
-        "accion": null,
-        "destino": "c1_07"
-      },
-      {
-        "nodo": "c1_07",
-        "opcion": 2,
-        "texto": "Tratar de descongelarla con una secadora",
-        "accion": null,
-        "destino": "c1_07b"
-      },
-      {
-        "nodo": "c1_07b",
-        "opcion": 1,
-        "texto": "Seguir descongelándola hasta liberarla",
-        "accion": null,
-        "destino": "c1_lib"
-      },
-      {
-        "nodo": "c1_lib",
-        "opcion": 2,
-        "texto": "Empujarla de vuelta al congelador",
-        "accion": null,
-        "destino": "c1_08"
-      },
-      {
-        "nodo": "c1_08",
-        "opcion": 1,
-        "texto": "Raspar un litro de escarcha y venderlo",
-        "accion": null,
-        "destino": "c1_09"
-      },
-      {
-        "nodo": "c1_09",
-        "opcion": 2,
-        "texto": "Cobrar carísimo",
-        "accion": null,
-        "destino": "c1_10"
-      },
-      {
-        "nodo": "c1_10",
-        "opcion": 3,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_10"
-      },
-      {
-        "nodo": "c1_10",
-        "opcion": 3,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_10"
-      },
-      {
-        "nodo": "c1_10",
-        "opcion": 2,
-        "texto": "Amenazarlo para que no vuelva",
-        "accion": null,
-        "destino": "c1_d1"
-      },
-      {
-        "nodo": "c1_d1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_d1"
-      },
-      {
-        "nodo": "c1_d1",
-        "opcion": 5,
-        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
-        "accion": "curar",
-        "destino": "c1_d1"
-      },
-      {
-        "nodo": "c1_d1",
-        "opcion": 1,
-        "texto": "Contratarlo",
-        "accion": null,
-        "destino": "c1_d2"
-      },
-      {
-        "nodo": "c1_d2",
-        "opcion": 3,
-        "texto": "Regalarle una nieve de fresa",
-        "accion": null,
-        "destino": "c1_d3"
-      },
-      {
-        "nodo": "c1_d3",
-        "opcion": 5,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_d3"
-      },
-      {
-        "nodo": "c1_d3",
-        "opcion": 1,
-        "texto": "Comprar un letrero luminoso",
-        "accion": null,
-        "destino": "c1_11"
-      },
-      {
-        "nodo": "c1_11",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c1_11"
-      },
-      {
-        "nodo": "c1_11",
-        "opcion": 2,
-        "texto": "Ir a la biblioteca a buscar recetas de verdad",
-        "accion": null,
-        "destino": "c2_01"
-      },
-      {
-        "nodo": "c2_01",
-        "opcion": 1,
-        "texto": "Invitarla a un «tour exclusivo» por el sótano",
-        "accion": null,
-        "destino": "c2_02"
-      },
-      {
-        "nodo": "c2_02",
-        "opcion": 2,
-        "texto": "Quitarle el teléfono de un manotazo",
-        "accion": null,
-        "destino": "c2_03"
-      },
-      {
-        "nodo": "c2_03",
-        "opcion": 2,
-        "texto": "Cerrar la puerta del congelador y sacarla de ahí",
-        "accion": null,
-        "destino": "c2_du1"
-      },
-      {
-        "nodo": "c2_du1",
-        "opcion": 2,
-        "texto": "Poner un límite de clientes",
-        "accion": null,
-        "destino": "c2_du2"
-      },
-      {
-        "nodo": "c2_du2",
-        "opcion": 1,
-        "texto": "Decir que es parte de una campaña de misterio",
-        "accion": null,
-        "destino": "c2_du3"
-      },
-      {
-        "nodo": "c2_du3",
-        "opcion": 1,
-        "texto": "Grabar un video con un sótano falso lleno de cajas",
-        "accion": null,
-        "destino": "c2_04"
-      },
-      {
-        "nodo": "c2_04",
-        "opcion": 1,
-        "texto": "Decirle que ahora fabricas tu propio hielo",
+        "texto": "Decirle que es una escultura de hielo",
         "accion": null,
         "destino": "c2_p1"
       },
@@ -11785,57 +10615,64 @@
       },
       {
         "nodo": "c2_gu1",
-        "opcion": 2,
-        "texto": "Negarte",
+        "opcion": 1,
+        "texto": "Darle una muestra",
         "accion": null,
         "destino": "c2_gu2"
       },
       {
         "nodo": "c2_gu2",
-        "opcion": 2,
-        "texto": "Dormir esa noche en la nevería",
+        "opcion": 1,
+        "texto": "Revisar si falta algo",
         "accion": null,
         "destino": "c2_gu3"
       },
       {
         "nodo": "c2_gu3",
-        "opcion": 1,
-        "texto": "Guardar el guante como evidencia",
+        "opcion": 3,
+        "texto": "Ir a confrontar a la doctora",
         "accion": null,
         "destino": "c2_gu4"
       },
       {
         "nodo": "c2_gu4",
-        "opcion": 3,
-        "texto": "Llevarla al sótano... y dejarla ahí",
+        "opcion": 1,
+        "texto": "Aceptarla como cómplice",
         "accion": null,
         "destino": "c2_08"
       },
       {
         "nodo": "c2_08",
-        "opcion": 3,
-        "texto": "Invitarla a ver el sótano «para que no haya dudas»",
+        "opcion": 1,
+        "texto": "Darle una entrevista",
         "accion": null,
-        "destino": "c2_09b"
+        "destino": "c2_09"
       },
       {
-        "nodo": "c2_09b",
+        "nodo": "c2_09",
         "opcion": 1,
-        "texto": "Empujarla al congelador",
+        "texto": "Responder con calma: «Secreto de la casa»",
         "accion": null,
         "destino": "c2_mo1"
       },
       {
         "nodo": "c2_mo1",
-        "opcion": 2,
-        "texto": "Invitarla a pasar",
+        "opcion": 1,
+        "texto": "Perderla en el mercado",
         "accion": null,
         "destino": "c2_mo2"
       },
       {
         "nodo": "c2_mo2",
-        "opcion": 3,
-        "texto": "Quitarle las cubetas a la fuerza",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_mo2"
+      },
+      {
+        "nodo": "c2_mo2",
+        "opcion": 2,
+        "texto": "Decir que son pruebas de recetas",
         "accion": null,
         "destino": "c2_mo3"
       },
@@ -11855,9 +10692,16 @@
       },
       {
         "nodo": "c2_10",
-        "opcion": 2,
-        "texto": "Conformarte con los sabores que ya tienes",
+        "opcion": 3,
+        "texto": "Pedirle su receta de limonada para hacer una nieve honesta",
         "accion": null,
+        "destino": "c2_li1"
+      },
+      {
+        "nodo": "c2_li1",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c2_li1"
       },
       {
@@ -11869,15 +10713,15 @@
       },
       {
         "nodo": "c2_li2",
-        "opcion": 2,
-        "texto": "Rechazar",
+        "opcion": 3,
+        "texto": "Aceptar, pero pedir la mitad de la taquilla",
         "accion": null,
         "destino": "c2_li3"
       },
       {
         "nodo": "c2_li3",
-        "opcion": 2,
-        "texto": "Bajar a revisar",
+        "opcion": 1,
+        "texto": "Subir la música para tapar el zumbido",
         "accion": null,
         "destino": "c2_li4"
       },
@@ -11890,16 +10734,16 @@
       },
       {
         "nodo": "c2_13",
-        "opcion": 1,
-        "texto": "Salir en televisión",
+        "opcion": 2,
+        "texto": "Mandar a Cereza en tu lugar",
         "accion": null,
         "destino": "c2_tv1"
       },
       {
         "nodo": "c2_tv1",
-        "opcion": 6,
-        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
-        "accion": "curar",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c2_tv1"
       },
       {
@@ -11918,29 +10762,22 @@
       },
       {
         "nodo": "c2_tv2",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_tv2"
-      },
-      {
-        "nodo": "c2_tv2",
-        "opcion": 3,
-        "texto": "Hacerla firmar un contrato de confidencialidad",
+        "opcion": 1,
+        "texto": "Actuar una rutina falsa",
         "accion": null,
         "destino": "c2_tv3"
       },
       {
         "nodo": "c2_tv3",
-        "opcion": 4,
-        "texto": "Apagar la tele y seguir trabajando",
+        "opcion": 3,
+        "texto": "Donar parte de las ganancias",
         "accion": null,
         "destino": "c2_14"
       },
       {
         "nodo": "c2_14",
-        "opcion": 3,
-        "texto": "Apagar el congelador por las noches",
+        "opcion": 2,
+        "texto": "Colgarte del poste con un «diablito»",
         "accion": null,
         "destino": "c2_luz1"
       },
@@ -11953,50 +10790,57 @@
       },
       {
         "nodo": "c2_luz2",
-        "opcion": 2,
+        "opcion": 3,
         "texto": "Sobornar al inspector",
         "accion": null,
         "destino": "c2_15"
       },
       {
         "nodo": "c2_15",
-        "opcion": 2,
-        "texto": "Bajar al sótano a verlas",
-        "accion": null,
-        "destino": "c2_16"
-      },
-      {
-        "nodo": "c2_16",
-        "opcion": 2,
-        "texto": "Bajar todavía más la temperatura",
+        "opcion": 1,
+        "texto": "Ignorarlo y volver a dormir",
         "accion": null,
         "destino": "c2_fin1"
       },
       {
         "nodo": "c2_fin1",
-        "opcion": 3,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c2_fin1"
-      },
-      {
-        "nodo": "c2_fin1",
         "opcion": 2,
-        "texto": "Darle trabajo en la nevería",
+        "texto": "Mandarlo a un hotel",
         "accion": null,
         "destino": "c2_fin2"
       },
       {
         "nodo": "c2_fin2",
-        "opcion": 2,
-        "texto": "Decir que hay ratas",
+        "opcion": 5,
+        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
+        "accion": "curar",
+        "destino": "c2_fin2"
+      },
+      {
+        "nodo": "c2_fin2",
+        "opcion": 1,
+        "texto": "Decir que guardas helado carísimo",
         "accion": null,
         "destino": "c2_fin3"
       },
       {
         "nodo": "c2_fin3",
-        "opcion": 2,
-        "texto": "Rechazarlo",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_fin3"
+      },
+      {
+        "nodo": "c2_fin3",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_fin3"
+      },
+      {
+        "nodo": "c2_fin3",
+        "opcion": 3,
+        "texto": "Aceptarlo y comprar un segundo congelador",
         "accion": null,
         "destino": "c2_fin4"
       },
@@ -12010,8 +10854,8 @@
       {
         "nodo": "c3_01",
         "opcion": 4,
-        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
-        "accion": "trabajar",
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
         "destino": "c3_01"
       },
       {
@@ -12023,36 +10867,36 @@
       },
       {
         "nodo": "c3_i1",
-        "opcion": 4,
-        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
-        "accion": "comer",
-        "destino": "c3_i1"
-      },
-      {
-        "nodo": "c3_i1",
-        "opcion": 3,
-        "texto": "«Con Cereza, revisando cuentas»",
+        "opcion": 1,
+        "texto": "«En mi casa, durmiendo»",
         "accion": null,
         "destino": "c3_i2"
       },
       {
         "nodo": "c3_i2",
-        "opcion": 3,
-        "texto": "Decir que se perdieron",
+        "opcion": 2,
+        "texto": "Mostrarle libros falsos que haces en la noche",
         "accion": null,
         "destino": "c3_i3"
       },
       {
         "nodo": "c3_i3",
-        "opcion": 2,
-        "texto": "Ofrecerle un pañuelo",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_i3"
+      },
+      {
+        "nodo": "c3_i3",
+        "opcion": 1,
+        "texto": "Reírte de los nervios",
         "accion": null,
         "destino": "c3_i4"
       },
       {
         "nodo": "c3_i4",
-        "opcion": 3,
-        "texto": "Pegarla en la pared",
+        "opcion": 2,
+        "texto": "Romperla",
         "accion": null,
         "destino": "c3_02"
       },
@@ -12065,15 +10909,22 @@
       },
       {
         "nodo": "c3_03",
-        "opcion": 2,
-        "texto": "Exigirle una orden de cateo",
+        "opcion": 1,
+        "texto": "Dejarlo bajar",
+        "accion": null,
+        "destino": "c3_04"
+      },
+      {
+        "nodo": "c3_04",
+        "opcion": 1,
+        "texto": "«Es carne para tacos, inspector»",
         "accion": null,
         "destino": "c3_v1"
       },
       {
         "nodo": "c3_v1",
-        "opcion": 2,
-        "texto": "Ignorarlos",
+        "opcion": 1,
+        "texto": "Unirte al comité",
         "accion": null,
         "destino": "c3_v2"
       },
@@ -12093,8 +10944,1182 @@
       },
       {
         "nodo": "c3_v4",
+        "opcion": 1,
+        "texto": "Limpiarla",
+        "accion": null,
+        "destino": "c3_05"
+      },
+      {
+        "nodo": "c3_05",
+        "opcion": 1,
+        "texto": "Rentar un generador de emergencia (80 monedas)",
+        "accion": null,
+        "destino": "c3_06"
+      },
+      {
+        "nodo": "c3_06",
         "opcion": 2,
-        "texto": "Dejarla",
+        "texto": "Seguirla a escondidas cuando salga",
+        "accion": null,
+        "destino": "c3_08"
+      },
+      {
+        "nodo": "c3_08",
+        "opcion": 1,
+        "texto": "Acercarte a escuchar",
+        "accion": null,
+        "destino": "c3_c1"
+      },
+      {
+        "nodo": "c3_c1",
+        "opcion": 2,
+        "texto": "Ignorarlo",
+        "accion": null,
+        "destino": "c3_c2"
+      },
+      {
+        "nodo": "c3_c2",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_c2"
+      },
+      {
+        "nodo": "c3_c2",
+        "opcion": 1,
+        "texto": "Darle vacaciones",
+        "accion": null,
+        "destino": "c3_c3"
+      },
+      {
+        "nodo": "c3_c3",
+        "opcion": 3,
+        "texto": "Ir a la imprenta",
+        "accion": null,
+        "destino": "c3_c4"
+      },
+      {
+        "nodo": "c3_c4",
+        "opcion": 3,
+        "texto": "Comprar unas por curiosidad",
+        "accion": null,
+        "destino": "c3_09"
+      },
+      {
+        "nodo": "c3_09",
+        "opcion": 3,
+        "texto": "Subir los precios al doble",
+        "accion": null,
+        "destino": "c3_s1"
+      },
+      {
+        "nodo": "c3_s1",
+        "opcion": 1,
+        "texto": "Darle un descanso al congelador",
+        "accion": null,
+        "destino": "c3_s2"
+      },
+      {
+        "nodo": "c3_s2",
+        "opcion": 1,
+        "texto": "Devolverle su dinero",
+        "accion": null,
+        "destino": "c3_s3"
+      },
+      {
+        "nodo": "c3_s3",
+        "opcion": 3,
+        "texto": "Subir un poco la temperatura",
+        "accion": null,
+        "destino": "c3_10"
+      },
+      {
+        "nodo": "c3_10",
+        "opcion": 2,
+        "texto": "Regatear hasta 50 monedas",
+        "accion": null,
+        "destino": "c3_11"
+      },
+      {
+        "nodo": "c3_11",
+        "opcion": 3,
+        "texto": "Darle una patada",
+        "accion": null,
+        "destino": "c3_12"
+      },
+      {
+        "nodo": "c3_12",
+        "opcion": 5,
+        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
+        "accion": "curar",
+        "destino": "c3_12"
+      },
+      {
+        "nodo": "c3_12",
+        "opcion": 1,
+        "texto": "Aceptar una reunión",
+        "accion": null,
+        "destino": "c3_f1"
+      },
+      {
+        "nodo": "c3_f1",
+        "opcion": 2,
+        "texto": "Dejar que él pague",
+        "accion": null,
+        "destino": "c3_f2"
+      },
+      {
+        "nodo": "c3_f2",
+        "opcion": 1,
+        "texto": "Darle una receta falsa",
+        "accion": null,
+        "destino": "c3_f3"
+      },
+      {
+        "nodo": "c3_f3",
+        "opcion": 3,
+        "texto": "Mostrarte desinteresado",
+        "accion": null,
+        "destino": "c3_13"
+      },
+      {
+        "nodo": "c3_13",
+        "opcion": 2,
+        "texto": "Seguir raspando",
+        "accion": null,
+        "destino": "c3_14"
+      },
+      {
+        "nodo": "c3_14",
+        "opcion": 2,
+        "texto": "Negarte rotundamente",
+        "accion": null,
+        "destino": "c3_x1"
+      },
+      {
+        "nodo": "c3_x1",
+        "opcion": 1,
+        "texto": "Hablar con ella",
+        "accion": null,
+        "destino": "c3_x2"
+      },
+      {
+        "nodo": "c3_x2",
+        "opcion": 2,
+        "texto": "Poner harina en el piso como trampa",
+        "accion": null,
+        "destino": "c3_x3"
+      },
+      {
+        "nodo": "c3_x3",
+        "opcion": 3,
+        "texto": "Tomarle fotos a las huellas",
+        "accion": null,
+        "destino": "c4_01"
+      },
+      {
+        "nodo": "c4_01",
+        "opcion": 1,
+        "texto": "Abrir una caja",
+        "accion": null,
+        "destino": "c4_02"
+      },
+      {
+        "nodo": "c4_02",
+        "opcion": 1,
+        "texto": "Tirarlas al río ahora mismo",
+        "accion": null,
+        "destino": "c4_04"
+      },
+      {
+        "nodo": "c4_04",
+        "opcion": 4,
+        "texto": "Dejarlos buscar tranquilamente: no hay nada",
+        "accion": null,
+        "destino": "t_02"
+      },
+      {
+        "nodo": "t_02",
+        "opcion": 2,
+        "texto": "Declarar a su favor para tenerla en deuda contigo",
+        "accion": null,
+        "destino": "t_a1"
+      },
+      {
+        "nodo": "t_a1",
+        "opcion": 2,
+        "texto": "Darle el día libre a todos",
+        "accion": null,
+        "destino": "t_a2"
+      },
+      {
+        "nodo": "t_a2",
+        "opcion": 2,
+        "texto": "Exigirle una disculpa pública",
+        "accion": null,
+        "destino": "t_a3"
+      },
+      {
+        "nodo": "t_a3",
+        "opcion": 1,
+        "texto": "Agradecerle",
+        "accion": null,
+        "destino": "t_03"
+      },
+      {
+        "nodo": "t_03",
+        "opcion": 1,
+        "texto": "Firmar la franquicia",
+        "accion": null,
+        "destino": "t_s1"
+      },
+      {
+        "nodo": "t_s1",
+        "opcion": 3,
+        "texto": "Invitarlo a ser socio",
+        "accion": null,
+        "destino": "t_s2"
+      },
+      {
+        "nodo": "t_s2",
+        "opcion": 2,
+        "texto": "Ser tú mismo el gerente",
+        "accion": null,
+        "destino": "t_s3"
+      },
+      {
+        "nodo": "t_s3",
+        "opcion": 2,
+        "texto": "Invitar a Durazna a transmitir",
+        "accion": null,
+        "destino": "t_s4"
+      },
+      {
+        "nodo": "t_s4",
+        "opcion": 2,
+        "texto": "Crear un sabor de coco artificial",
+        "accion": null,
+        "destino": "t_s5"
+      },
+      {
+        "nodo": "t_s5",
+        "opcion": 1,
+        "texto": "Hacer una fiesta",
+        "accion": null,
+        "destino": "t_04"
+      },
+      {
+        "nodo": "t_04",
+        "opcion": 3,
+        "texto": "Rotar el mismo congelador entre sucursales",
+        "accion": null,
+        "destino": "t_l1"
+      },
+      {
+        "nodo": "t_l1",
+        "opcion": 2,
+        "texto": "Mostrarle solo la fábrica",
+        "accion": null,
+        "destino": "t_l2"
+      },
+      {
+        "nodo": "t_l2",
+        "opcion": 1,
+        "texto": "Darle 300 monedas",
+        "accion": null,
+        "destino": "t_l3"
+      },
+      {
+        "nodo": "t_l3",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "t_l3"
+      },
+      {
+        "nodo": "t_l3",
+        "opcion": 2,
+        "texto": "Regañarla",
+        "accion": null,
+        "destino": "t_l4"
+      },
+      {
+        "nodo": "t_l4",
+        "opcion": 1,
+        "texto": "Decirle la verdad",
+        "accion": null,
+        "destino": "t_l5"
+      },
+      {
+        "nodo": "t_l5",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "t_l5"
+      },
+      {
+        "nodo": "t_l5",
+        "opcion": 1,
+        "texto": "Usar el sótano de una sucursal",
+        "accion": null,
+        "destino": "t_05"
+      },
+      {
+        "nodo": "t_05",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "t_05"
+      },
+      {
+        "nodo": "t_05",
+        "opcion": 2,
+        "texto": "Rechazarla",
+        "accion": null,
+        "destino": "t_07"
+      },
+      {
+        "nodo": "t_07",
+        "opcion": 3,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "t_07"
+      },
+      {
+        "nodo": "t_07",
+        "opcion": 2,
+        "texto": "Invitarla a un «tour por la fábrica»",
+        "accion": null,
+        "destino": "t_p1"
+      },
+      {
+        "nodo": "t_p1",
+        "opcion": 2,
+        "texto": "No darle importancia",
+        "accion": null,
+        "destino": "t_p2"
+      },
+      {
+        "nodo": "t_p2",
+        "opcion": 2,
+        "texto": "No contestar",
+        "accion": null,
+        "destino": "t_p3"
+      },
+      {
+        "nodo": "t_p3",
+        "opcion": 1,
+        "texto": "Colaborar",
+        "accion": null,
+        "destino": "t_p4"
+      },
+      {
+        "nodo": "t_p4",
+        "opcion": 1,
+        "texto": "Tomar vacaciones",
+        "accion": null,
+        "destino": "t_08"
+      },
+      {
+        "nodo": "t_08",
+        "opcion": 1,
+        "texto": "Liberar a todas las frutas y usar solo sabor sintético",
+        "accion": null,
+        "destino": "f_triunfo_limpio"
+      }
+    ]
+  },
+  {
+    "final": "f_z_huida",
+    "personaje": "Melonie",
+    "decisiones": 107,
+    "secuencia": [
+      3,
+      1,
+      2,
+      2,
+      3,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      1,
+      1,
+      4,
+      2,
+      1,
+      1,
+      3,
+      2,
+      1,
+      4,
+      1,
+      3,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      2,
+      3,
+      6,
+      3,
+      2,
+      4,
+      2,
+      4,
+      4,
+      1,
+      5,
+      1,
+      2,
+      2,
+      1,
+      3,
+      5,
+      3,
+      2,
+      3,
+      4,
+      4,
+      4,
+      1,
+      3,
+      2,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      1,
+      3,
+      1,
+      2,
+      2,
+      3,
+      2,
+      1,
+      1,
+      4,
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      2,
+      3,
+      2,
+      2,
+      1,
+      2,
+      4,
+      3,
+      2,
+      2,
+      1,
+      2,
+      3,
+      3,
+      4,
+      1,
+      1,
+      3,
+      3,
+      1,
+      2,
+      2,
+      1,
+      1,
+      3,
+      4,
+      2,
+      3
+    ],
+    "pasos": [
+      {
+        "nodo": 1,
+        "opcion": 3,
+        "texto": "Melonie, el melón: la más resistente (120 de vida), trae su teléfono",
+        "accion": null,
+        "destino": "c1_01"
+      },
+      {
+        "nodo": "c1_01",
+        "opcion": 1,
+        "texto": "Darle un abono de 100 monedas",
+        "accion": null,
+        "destino": "c1_m1"
+      },
+      {
+        "nodo": "c1_m1",
+        "opcion": 2,
+        "texto": "Cobrarle",
+        "accion": null,
+        "destino": "c1_m2"
+      },
+      {
+        "nodo": "c1_m2",
+        "opcion": 2,
+        "texto": "Gritar ofertas más fuerte que ellos",
+        "accion": null,
+        "destino": "c1_m3"
+      },
+      {
+        "nodo": "c1_m3",
+        "opcion": 3,
+        "texto": "Ponerle una cáscara de plátano en el camino",
+        "accion": null,
+        "destino": "c1_m4"
+      },
+      {
+        "nodo": "c1_m4",
+        "opcion": 1,
+        "texto": "Esconderlos en el colchón",
+        "accion": null,
+        "destino": "c1_m5"
+      },
+      {
+        "nodo": "c1_m5",
+        "opcion": 1,
+        "texto": "Despertar con emoción",
+        "accion": null,
+        "destino": "c1_02"
+      },
+      {
+        "nodo": "c1_02",
+        "opcion": 2,
+        "texto": "Robarle la idea y hacerlo por tu cuenta",
+        "accion": null,
+        "destino": "c1_02b"
+      },
+      {
+        "nodo": "c1_02b",
+        "opcion": 2,
+        "texto": "Contratarla solo por las tardes",
+        "accion": null,
+        "destino": "c1_03"
+      },
+      {
+        "nodo": "c1_03",
+        "opcion": 2,
+        "texto": "Rentar la bodega vieja de la orilla (50 monedas)",
+        "accion": null,
+        "destino": "c1_l1"
+      },
+      {
+        "nodo": "c1_l1",
+        "opcion": 3,
+        "texto": "[Trabajo] Hacer un turno extra en el mercado (+50 monedas, -25 energia)",
+        "accion": "trabajar",
+        "destino": "c1_l1"
+      },
+      {
+        "nodo": "c1_l1",
+        "opcion": 1,
+        "texto": "Limpiar todo sin ayuda",
+        "accion": null,
+        "destino": "c1_l2"
+      },
+      {
+        "nodo": "c1_l2",
+        "opcion": 1,
+        "texto": "Leerlo",
+        "accion": null,
+        "destino": "c1_l3"
+      },
+      {
+        "nodo": "c1_l3",
+        "opcion": 4,
+        "texto": "[Descanso] Dormir un rato (+40 energia)",
+        "accion": "dormir",
+        "destino": "c1_l3"
+      },
+      {
+        "nodo": "c1_l3",
+        "opcion": 2,
+        "texto": "Reírte",
+        "accion": null,
+        "destino": "c1_04"
+      },
+      {
+        "nodo": "c1_04",
+        "opcion": 1,
+        "texto": "Encenderlo en modo normal",
+        "accion": null,
+        "destino": "c1_05"
+      },
+      {
+        "nodo": "c1_05",
+        "opcion": 1,
+        "texto": "Experimentar toda la noche con recetas",
+        "accion": null,
+        "destino": "c1_r1"
+      },
+      {
+        "nodo": "c1_r1",
+        "opcion": 3,
+        "texto": "Tirarla",
+        "accion": null,
+        "destino": "c1_r2"
+      },
+      {
+        "nodo": "c1_r2",
+        "opcion": 2,
+        "texto": "Tratarlo como a cualquiera",
+        "accion": null,
+        "destino": "c1_r3"
+      },
+      {
+        "nodo": "c1_r3",
+        "opcion": 1,
+        "texto": "Revisarlo con cuidado",
+        "accion": null,
+        "destino": "c1_r4"
+      },
+      {
+        "nodo": "c1_r4",
+        "opcion": 4,
+        "texto": "[Descanso] Dormir un rato (+40 energia)",
+        "accion": "dormir",
+        "destino": "c1_r4"
+      },
+      {
+        "nodo": "c1_r4",
+        "opcion": 1,
+        "texto": "Regalarlas en el asilo",
+        "accion": null,
+        "destino": "c1_06"
+      },
+      {
+        "nodo": "c1_06",
+        "opcion": 3,
+        "texto": "Quedarte sin poder moverte del susto",
+        "accion": null,
+        "destino": "c1_07"
+      },
+      {
+        "nodo": "c1_07",
+        "opcion": 2,
+        "texto": "Tratar de descongelarla con una secadora",
+        "accion": null,
+        "destino": "c1_07b"
+      },
+      {
+        "nodo": "c1_07b",
+        "opcion": 2,
+        "texto": "Apagar la secadora y pensarlo mejor",
+        "accion": null,
+        "destino": "c1_08"
+      },
+      {
+        "nodo": "c1_08",
+        "opcion": 2,
+        "texto": "Tapar el congelador con una lona y no decidir hoy",
+        "accion": null,
+        "destino": "c1_09"
+      },
+      {
+        "nodo": "c1_09",
+        "opcion": 2,
+        "texto": "Cobrar carísimo",
+        "accion": null,
+        "destino": "c1_10"
+      },
+      {
+        "nodo": "c1_10",
+        "opcion": 3,
+        "texto": "Amenazarlo para que no vuelva",
+        "accion": null,
+        "destino": "c1_d1"
+      },
+      {
+        "nodo": "c1_d1",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c1_d1"
+      },
+      {
+        "nodo": "c1_d1",
+        "opcion": 2,
+        "texto": "Rechazarlo",
+        "accion": null,
+        "destino": "c1_d2"
+      },
+      {
+        "nodo": "c1_d2",
+        "opcion": 3,
+        "texto": "Regalarle una nieve de fresa",
+        "accion": null,
+        "destino": "c1_d3"
+      },
+      {
+        "nodo": "c1_d3",
+        "opcion": 6,
+        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
+        "accion": "curar",
+        "destino": "c1_d3"
+      },
+      {
+        "nodo": "c1_d3",
+        "opcion": 3,
+        "texto": "Comprarte ropa nueva",
+        "accion": null,
+        "destino": "c1_11"
+      },
+      {
+        "nodo": "c1_11",
+        "opcion": 2,
+        "texto": "Ir a la biblioteca a buscar recetas de verdad",
+        "accion": null,
+        "destino": "c2_01"
+      },
+      {
+        "nodo": "c2_01",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_01"
+      },
+      {
+        "nodo": "c2_01",
+        "opcion": 2,
+        "texto": "Darle una nieve gratis y despedirla",
+        "accion": null,
+        "destino": "c2_du1"
+      },
+      {
+        "nodo": "c2_du1",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_du1"
+      },
+      {
+        "nodo": "c2_du1",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_du1"
+      },
+      {
+        "nodo": "c2_du1",
+        "opcion": 1,
+        "texto": "Lanzar una promoción para influencers",
+        "accion": null,
+        "destino": "c2_du2"
+      },
+      {
+        "nodo": "c2_du2",
+        "opcion": 5,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_du2"
+      },
+      {
+        "nodo": "c2_du2",
+        "opcion": 1,
+        "texto": "Pedirle que lo borre",
+        "accion": null,
+        "destino": "c2_du3"
+      },
+      {
+        "nodo": "c2_du3",
+        "opcion": 2,
+        "texto": "Ignorar el trend",
+        "accion": null,
+        "destino": "c2_04"
+      },
+      {
+        "nodo": "c2_04",
+        "opcion": 2,
+        "texto": "Pedirle que te ayude a bajar unas cajas al sótano",
+        "accion": null,
+        "destino": "c2_05"
+      },
+      {
+        "nodo": "c2_05",
+        "opcion": 1,
+        "texto": "Forcejear con él",
+        "accion": null,
+        "destino": "c2_06"
+      },
+      {
+        "nodo": "c2_06",
+        "opcion": 3,
+        "texto": "Repartir bonos a quien te ayuda",
+        "accion": null,
+        "destino": "c2_p1"
+      },
+      {
+        "nodo": "c2_p1",
+        "opcion": 5,
+        "texto": "[Salud] Ir a la Cruz Roja de Frutilandia (40 monedas, +30 vida)",
+        "accion": "curar",
+        "destino": "c2_p1"
+      },
+      {
+        "nodo": "c2_p1",
+        "opcion": 3,
+        "texto": "Correrlo",
+        "accion": null,
+        "destino": "c2_p2"
+      },
+      {
+        "nodo": "c2_p2",
+        "opcion": 2,
+        "texto": "Mostrarle la cocina de arriba",
+        "accion": null,
+        "destino": "c2_p4"
+      },
+      {
+        "nodo": "c2_p4",
+        "opcion": 3,
+        "texto": "Ir a hablar con él en persona",
+        "accion": null,
+        "destino": "c2_07"
+      },
+      {
+        "nodo": "c2_07",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_07"
+      },
+      {
+        "nodo": "c2_07",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_07"
+      },
+      {
+        "nodo": "c2_07",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_07"
+      },
+      {
+        "nodo": "c2_07",
+        "opcion": 1,
+        "texto": "Contarle absolutamente todo",
+        "accion": null,
+        "destino": "c2_gu1"
+      },
+      {
+        "nodo": "c2_gu1",
+        "opcion": 3,
+        "texto": "Darle una muestra de tu nieve legal",
+        "accion": null,
+        "destino": "c2_gu2"
+      },
+      {
+        "nodo": "c2_gu2",
+        "opcion": 2,
+        "texto": "Cambiar la chapa",
+        "accion": null,
+        "destino": "c2_gu3"
+      },
+      {
+        "nodo": "c2_gu3",
+        "opcion": 1,
+        "texto": "Guardar el guante como evidencia",
+        "accion": null,
+        "destino": "c2_gu4"
+      },
+      {
+        "nodo": "c2_gu4",
+        "opcion": 2,
+        "texto": "Negarte",
+        "accion": null,
+        "destino": "c2_08"
+      },
+      {
+        "nodo": "c2_08",
+        "opcion": 1,
+        "texto": "Darle una entrevista",
+        "accion": null,
+        "destino": "c2_09"
+      },
+      {
+        "nodo": "c2_09",
+        "opcion": 1,
+        "texto": "Responder con calma: «Secreto de la casa»",
+        "accion": null,
+        "destino": "c2_mo1"
+      },
+      {
+        "nodo": "c2_mo1",
+        "opcion": 1,
+        "texto": "Perderla en el mercado",
+        "accion": null,
+        "destino": "c2_mo2"
+      },
+      {
+        "nodo": "c2_mo2",
+        "opcion": 2,
+        "texto": "Decir que son pruebas de recetas",
+        "accion": null,
+        "destino": "c2_mo3"
+      },
+      {
+        "nodo": "c2_mo3",
+        "opcion": 2,
+        "texto": "Decirle que lo vas a pensar",
+        "accion": null,
+        "destino": "c2_mo4"
+      },
+      {
+        "nodo": "c2_mo4",
+        "opcion": 3,
+        "texto": "Decirle que no pierda la esperanza",
+        "accion": null,
+        "destino": "c2_10"
+      },
+      {
+        "nodo": "c2_10",
+        "opcion": 3,
+        "texto": "Pedirle su receta de limonada para hacer una nieve honesta",
+        "accion": null,
+        "destino": "c2_li1"
+      },
+      {
+        "nodo": "c2_li1",
+        "opcion": 1,
+        "texto": "Atenderlo",
+        "accion": null,
+        "destino": "c2_li2"
+      },
+      {
+        "nodo": "c2_li2",
+        "opcion": 3,
+        "texto": "Aceptar, pero pedir la mitad de la taquilla",
+        "accion": null,
+        "destino": "c2_li3"
+      },
+      {
+        "nodo": "c2_li3",
+        "opcion": 1,
+        "texto": "Subir la música para tapar el zumbido",
+        "accion": null,
+        "destino": "c2_li4"
+      },
+      {
+        "nodo": "c2_li4",
+        "opcion": 2,
+        "texto": "Quemarla",
+        "accion": null,
+        "destino": "c2_13"
+      },
+      {
+        "nodo": "c2_13",
+        "opcion": 2,
+        "texto": "Rechazar la entrevista",
+        "accion": null,
+        "destino": "c2_tv1"
+      },
+      {
+        "nodo": "c2_tv1",
+        "opcion": 3,
+        "texto": "Cancelar la entrevista",
+        "accion": null,
+        "destino": "c2_tv2"
+      },
+      {
+        "nodo": "c2_tv2",
+        "opcion": 2,
+        "texto": "Dejar que te siga",
+        "accion": null,
+        "destino": "c2_tv3"
+      },
+      {
+        "nodo": "c2_tv3",
+        "opcion": 1,
+        "texto": "Celebrar",
+        "accion": null,
+        "destino": "c2_14"
+      },
+      {
+        "nodo": "c2_14",
+        "opcion": 1,
+        "texto": "Pagar el recibo (120 monedas)",
+        "accion": null,
+        "destino": "c2_luz1"
+      },
+      {
+        "nodo": "c2_luz1",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_luz1"
+      },
+      {
+        "nodo": "c2_luz1",
+        "opcion": 2,
+        "texto": "Apagarlo una hora",
+        "accion": null,
+        "destino": "c2_luz2"
+      },
+      {
+        "nodo": "c2_luz2",
+        "opcion": 2,
+        "texto": "Sobornar al inspector",
+        "accion": null,
+        "destino": "c2_15"
+      },
+      {
+        "nodo": "c2_15",
+        "opcion": 3,
+        "texto": "Tomarte un té de tila",
+        "accion": null,
+        "destino": "c2_fin1"
+      },
+      {
+        "nodo": "c2_fin1",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_fin1"
+      },
+      {
+        "nodo": "c2_fin1",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_fin1"
+      },
+      {
+        "nodo": "c2_fin1",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c2_fin1"
+      },
+      {
+        "nodo": "c2_fin1",
+        "opcion": 2,
+        "texto": "Mandarlo a un hotel",
+        "accion": null,
+        "destino": "c2_fin2"
+      },
+      {
+        "nodo": "c2_fin2",
+        "opcion": 3,
+        "texto": "Cambiar de tema",
+        "accion": null,
+        "destino": "c2_fin3"
+      },
+      {
+        "nodo": "c2_fin3",
+        "opcion": 2,
+        "texto": "Rechazarlo",
+        "accion": null,
+        "destino": "c2_fin4"
+      },
+      {
+        "nodo": "c2_fin4",
+        "opcion": 2,
+        "texto": "Sentir culpa",
+        "accion": null,
+        "destino": "c3_01"
+      },
+      {
+        "nodo": "c3_01",
+        "opcion": 1,
+        "texto": "Ofrecerle una nieve de cortesía",
+        "accion": null,
+        "destino": "c3_i1"
+      },
+      {
+        "nodo": "c3_i1",
+        "opcion": 2,
+        "texto": "«Aquí, en la nevería»",
+        "accion": null,
+        "destino": "c3_i2"
+      },
+      {
+        "nodo": "c3_i2",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_i2"
+      },
+      {
+        "nodo": "c3_i2",
+        "opcion": 3,
+        "texto": "Decir que se perdieron",
+        "accion": null,
+        "destino": "c3_i3"
+      },
+      {
+        "nodo": "c3_i3",
+        "opcion": 2,
+        "texto": "Ofrecerle un pañuelo",
+        "accion": null,
+        "destino": "c3_i4"
+      },
+      {
+        "nodo": "c3_i4",
+        "opcion": 2,
+        "texto": "Romperla",
+        "accion": null,
+        "destino": "c3_02"
+      },
+      {
+        "nodo": "c3_02",
+        "opcion": 1,
+        "texto": "«Me dijo que se mudaba a otro pueblo»",
+        "accion": null,
+        "destino": "c3_03"
+      },
+      {
+        "nodo": "c3_03",
+        "opcion": 2,
+        "texto": "Exigirle una orden de cateo",
+        "accion": null,
+        "destino": "c3_v1"
+      },
+      {
+        "nodo": "c3_v1",
+        "opcion": 3,
+        "texto": "Mandarles nieve gratis a la junta",
+        "accion": null,
+        "destino": "c3_v2"
+      },
+      {
+        "nodo": "c3_v2",
+        "opcion": 3,
+        "texto": "Hacer descuento a los manifestantes",
+        "accion": null,
+        "destino": "c3_v3"
+      },
+      {
+        "nodo": "c3_v3",
+        "opcion": 4,
+        "texto": "[Descanso] Comprar algo de comer (25 monedas, +30 energia)",
+        "accion": "comer",
+        "destino": "c3_v3"
+      },
+      {
+        "nodo": "c3_v3",
+        "opcion": 1,
+        "texto": "Preguntarle qué secretos",
+        "accion": null,
+        "destino": "c3_v4"
+      },
+      {
+        "nodo": "c3_v4",
+        "opcion": 1,
+        "texto": "Limpiarla",
         "accion": null,
         "destino": "c3_05"
       },
@@ -12107,29 +12132,29 @@
       },
       {
         "nodo": "z_01",
-        "opcion": 2,
-        "texto": "Defenderte con la pala del hielo",
+        "opcion": 3,
+        "texto": "Salir corriendo a la calle",
         "accion": null,
         "destino": "z_02"
       },
       {
         "nodo": "z_02",
-        "opcion": 2,
-        "texto": "Atrincherarte en la nevería",
+        "opcion": 1,
+        "texto": "Ir a la comisaría",
         "accion": null,
-        "destino": "z_04"
+        "destino": "z_03"
       },
       {
-        "nodo": "z_04",
+        "nodo": "z_03",
         "opcion": 2,
-        "texto": "Esconderte hasta que se vayan",
+        "texto": "Mentir: «Ni idea»",
         "accion": null,
         "destino": "z_r1"
       },
       {
         "nodo": "z_r1",
-        "opcion": 3,
-        "texto": "Subir a la azotea",
+        "opcion": 2,
+        "texto": "Juntar latas de comida",
         "accion": null,
         "destino": "z_r2"
       },
@@ -12142,22 +12167,29 @@
       },
       {
         "nodo": "z_r3",
-        "opcion": 3,
-        "texto": "Huir por la puerta de atrás",
+        "opcion": 1,
+        "texto": "Defenderte con un trapeador",
         "accion": null,
         "destino": "z_r4"
       },
       {
         "nodo": "z_r4",
-        "opcion": 2,
-        "texto": "Quedarte un rato más en el súper",
+        "opcion": 3,
+        "texto": "Pasar a la nevería por una secadora de pelo",
         "accion": null,
         "destino": "z_r5"
       },
       {
         "nodo": "z_r5",
-        "opcion": 1,
-        "texto": "Rescatarlo",
+        "opcion": 4,
+        "texto": "[Salud] Vendarte las heridas (+15 vida)",
+        "accion": "curar",
+        "destino": "z_r5"
+      },
+      {
+        "nodo": "z_r5",
+        "opcion": 2,
+        "texto": "Dejarlo",
         "accion": null,
         "destino": "z_05"
       },
@@ -13139,7 +13171,7 @@
       {
         "nodo": "z_p1",
         "opcion": 1,
-        "texto": "Ir tú solo",
+        "texto": "Ir sin compañía",
         "accion": null,
         "destino": "z_p2"
       },
@@ -13492,7 +13524,7 @@
       {
         "nodo": "c1_m5",
         "opcion": 1,
-        "texto": "Despertar emocionado",
+        "texto": "Despertar con emoción",
         "accion": null,
         "destino": "c1_02"
       },
@@ -13814,7 +13846,7 @@
       {
         "nodo": "c2_09",
         "opcion": 2,
-        "texto": "Ponerte nervioso y tartamudear",
+        "texto": "Tartamudear de los nervios",
         "accion": null,
         "destino": "c2_mo1"
       },
@@ -14178,7 +14210,7 @@
       {
         "nodo": "z_p1",
         "opcion": 1,
-        "texto": "Ir tú solo",
+        "texto": "Ir sin compañía",
         "accion": null,
         "destino": "z_p2"
       },
@@ -15569,7 +15601,7 @@
       {
         "nodo": "c1_m5",
         "opcion": 1,
-        "texto": "Despertar emocionado",
+        "texto": "Despertar con emoción",
         "accion": null,
         "destino": "c1_02"
       },
@@ -16087,7 +16119,7 @@
       {
         "nodo": "c2_fin4",
         "opcion": 1,
-        "texto": "Sentirte orgulloso",
+        "texto": "Sentir orgullo",
         "accion": null,
         "destino": "c3_01"
       },
@@ -16556,7 +16588,7 @@
       {
         "nodo": "c1_l1",
         "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "texto": "Limpiar todo sin ayuda",
         "accion": null,
         "destino": "c1_l2"
       },
@@ -16822,7 +16854,7 @@
       {
         "nodo": "c2_09",
         "opcion": 2,
-        "texto": "Ponerte nervioso y tartamudear",
+        "texto": "Tartamudear de los nervios",
         "accion": null,
         "destino": "c2_mo1"
       },
@@ -17527,7 +17559,7 @@
       {
         "nodo": "c1_l1",
         "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "texto": "Limpiar todo sin ayuda",
         "accion": null,
         "destino": "c1_l2"
       },
@@ -18108,7 +18140,7 @@
       {
         "nodo": "c2_fin4",
         "opcion": 1,
-        "texto": "Sentirte orgulloso",
+        "texto": "Sentir orgullo",
         "accion": null,
         "destino": "c3_01"
       },
@@ -18143,7 +18175,7 @@
       {
         "nodo": "c3_i3",
         "opcion": 1,
-        "texto": "Reírte nervioso",
+        "texto": "Reírte de los nervios",
         "accion": null,
         "destino": "c3_i4"
       },
@@ -19117,7 +19149,7 @@
       {
         "nodo": "g_03",
         "opcion": 2,
-        "texto": "Trabajar tú solo",
+        "texto": "Trabajar sin ayuda",
         "accion": null,
         "destino": "g_04"
       },
@@ -19575,7 +19607,7 @@
       {
         "nodo": "c1_06",
         "opcion": 3,
-        "texto": "Quedarte paralizado del susto",
+        "texto": "Quedarte sin poder moverte del susto",
         "accion": null,
         "destino": "c1_07"
       },
@@ -19974,7 +20006,7 @@
       {
         "nodo": "c3_i3",
         "opcion": 1,
-        "texto": "Reírte nervioso",
+        "texto": "Reírte de los nervios",
         "accion": null,
         "destino": "c3_i4"
       },
@@ -20661,7 +20693,7 @@
       {
         "nodo": "c1_06",
         "opcion": 3,
-        "texto": "Quedarte paralizado del susto",
+        "texto": "Quedarte sin poder moverte del susto",
         "accion": null,
         "destino": "c1_07"
       },
@@ -21060,7 +21092,7 @@
       {
         "nodo": "c3_i3",
         "opcion": 1,
-        "texto": "Reírte nervioso",
+        "texto": "Reírte de los nervios",
         "accion": null,
         "destino": "c3_i4"
       },
@@ -21559,7 +21591,7 @@
       {
         "nodo": "c1_l1",
         "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "texto": "Limpiar todo sin ayuda",
         "accion": null,
         "destino": "c1_l2"
       },
@@ -21825,7 +21857,7 @@
       {
         "nodo": "c2_09",
         "opcion": 2,
-        "texto": "Ponerte nervioso y tartamudear",
+        "texto": "Tartamudear de los nervios",
         "accion": null,
         "destino": "c2_mo1"
       },
@@ -21993,7 +22025,7 @@
       {
         "nodo": "c2_fin4",
         "opcion": 1,
-        "texto": "Sentirte orgulloso",
+        "texto": "Sentir orgullo",
         "accion": null,
         "destino": "c3_01"
       },
@@ -22676,7 +22708,7 @@
       {
         "nodo": "c1_m5",
         "opcion": 1,
-        "texto": "Despertar emocionado",
+        "texto": "Despertar con emoción",
         "accion": null,
         "destino": "c1_02"
       },
@@ -22711,7 +22743,7 @@
       {
         "nodo": "c1_l1",
         "opcion": 1,
-        "texto": "Limpiar todo tú solo",
+        "texto": "Limpiar todo sin ayuda",
         "accion": null,
         "destino": "c1_l2"
       },
@@ -23250,7 +23282,7 @@
       {
         "nodo": "c2_fin4",
         "opcion": 1,
-        "texto": "Sentirte orgulloso",
+        "texto": "Sentir orgullo",
         "accion": null,
         "destino": "c3_01"
       },
@@ -23285,7 +23317,7 @@
       {
         "nodo": "c3_i3",
         "opcion": 1,
-        "texto": "Reírte nervioso",
+        "texto": "Reírte de los nervios",
         "accion": null,
         "destino": "c3_i4"
       },

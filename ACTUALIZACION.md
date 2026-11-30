@@ -12,7 +12,7 @@ integrar lo añadido al repositorio.
 - Rama con las novedades: `historia`, commit `ebbdad8`.
 - Ampliación de entrega incorporada posteriormente: `d4681f9`, con introducción,
   menús, registro de finales, nuevas opciones y documentos de rutas.
-- Rama local de trabajo: `codex/integrar-historia`.
+- Rama de trabajo: `entrega-final`.
 - Clon de revisión: `.codex_tmp/upstream/`, excluido del control de versiones.
 
 La rama `historia` se incorporó por avance directo sobre una rama local nueva.
@@ -93,6 +93,21 @@ indicación del usuario.
 - `analisis.py`: no reportó requisitos imposibles. Conserva avisos de posibles
   reapariciones o menciones que el contexto identifica como intencionales; no es
   una demostración de coherencia narrativa completa.
+
+## Revisión final de coherencia
+
+- La interfaz muestra la introducción al abrir el juego.
+- El collar de hielo reinicia la partida sin provocar un error de guardado.
+- Un reinicio de tiempo ya no borra la marca que se gana en la misma decisión.
+- Los textos que se aplican a la protagonista dejaron de usar formas masculinas
+  para Manzanuela y Melonie.
+- Si abonaste 100 monedas a Don Mango, en `c1_10` solo te cobra las 200 restantes.
+- Después de destruir el Crono-3000 ya no se puede vender en `g_02`.
+- Se ajustaron textos que contradecían decisiones previas: el local rentado,
+  el viaje del tío, el chatarrero, la chapa, la nota anónima, la radio de la
+  comisaría, la campana, la doctora Pitahaya, el yate y las frutas congeladas.
+- `docs/RUTAS.md` y `docs/rutas.json` se regeneraron con la historia corregida, y las
+  líneas de evidencia de `docs/README_CONSOLA.md` corresponden a esta versión.
 
 ## Pendientes de alcance
 

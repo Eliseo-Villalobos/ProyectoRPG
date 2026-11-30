@@ -391,6 +391,8 @@ class Frutinovela(tk.Tk):
         self.nodo, self.resultado, self.jugador = procesar_decision(
             historia, self.nodo, indice, self.jugador)
         self.cambios = {k: self.jugador[k] - valor for k, valor in anteriores.items()} if anteriores else {}
+        if self.nodo == 1:   # El collar de hielo reinicia todo: se vuelve a elegir personaje.
+            self.jugador, self.cambios = None, {}
         self.mostrar()
         if self.autoguardado:
             self.guardar_actual(silencioso=True)
@@ -413,6 +415,9 @@ class Frutinovela(tk.Tk):
         cuerpo.insert("1.0", texto)
         cuerpo.configure(state="disabled")
         self.boton(ventana, "Cerrar", ventana.destroy).pack(fill="x", padx=10, pady=8)
+        ventana.bind("<Return>", lambda _e: ventana.destroy())
+        ventana.bind("<Escape>", lambda _e: ventana.destroy())
+        ventana.focus_set()
 
     def mostrar_introduccion(self):
         self.mostrar_info("Frutinovela · Introducción", "\n\n".join(
@@ -675,4 +680,6 @@ if __name__ == "__main__":
     errores = validar_historia(historia)
     if errores:
         raise ValueError("\n".join(errores))
-    Frutinovela().mainloop()
+    app = Frutinovela()
+    app.after(400, app.mostrar_introduccion)   # Al abrir, presenta la historia y la situación inicial.
+    app.mainloop()
